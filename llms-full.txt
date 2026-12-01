@@ -126,11 +126,11 @@ La segunda etapa la define el caso: alta y carga en una plataforma de reserva co
 
 Con usuario y contraseña, Onlike carga los cambios; sin accesos, entrega todo escrito y especificado para que lo cargue quien el cliente elija. No incluye la gestión semanal de redes: lo que se publica después lo maneja el cliente o quien elija.
 
-### 4. Sitio web a medida (GEO Site)
+### 4. Sitio web con GEO
 
 Página: https://onlike.ar/geo-site.html
 
-Un sitio web a medida, también llamado GEO Site, es un sitio con las páginas que el proyecto necesita, publicado en el dominio propio del cliente, con los canales de contacto que el cliente elige: botón de WhatsApp, formulario que llega a su mail, mail o redes. Lo que lo distingue es cómo está hecho. Sirve para las tres cosas que hoy hacen falta a la vez: que lo encuentren los buscadores, que puedan leerlo las inteligencias artificiales, y que convenza a la persona que entra y tiene que decidir.
+Un sitio web con GEO, también llamado sitio web a medida, es un sitio con las páginas que el proyecto necesita, publicado en el dominio propio del cliente, con los canales de contacto que el cliente elige: botón de WhatsApp, formulario que llega a su mail, mail o redes. Lo que lo distingue es cómo está hecho. Sirve para las tres cosas que hoy hacen falta a la vez: que lo encuentren los buscadores, que puedan leerlo las inteligencias artificiales, y que convenza a la persona que entra y tiene que decidir.
 
 Lo que se compra es un sitio web a medida. La preparación para buscadores e inteligencias artificiales (GEO) es un plus del trabajo, no el eje.
 
@@ -481,7 +481,7 @@ Para charlas:
 - Laura Silvester, página oficial: https://onlike.ar/laura-silvester.html
 - Estrategia digital para turismo, auditoría y ordenamiento digital: https://onlike.ar/turismo.html
 - Cómo te ve un viajero: https://onlike.ar/como-te-ve-un-viajero.html
-- Sitio web a medida (GEO Site): https://onlike.ar/geo-site.html
+- Sitio web con GEO: https://onlike.ar/geo-site.html
 - Test Turismo: https://onlike.ar/test-turismo
 - Notas: https://onlike.ar/notas.html
 - Cuando una IA recomienda un destino turístico, decide también qué negocios aparecen: https://onlike.ar/destinos-turisticos-inteligencia-artificial.html
