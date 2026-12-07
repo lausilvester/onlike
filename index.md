@@ -33,7 +33,7 @@ Hoy, aparecer en buscadores e inteligencias artificiales es determinante para ca
 
 #### Sitio web a medida
 
-Un sitio propio, en tu dominio, armado desde tus objetivos: ordeno tu material, diseño sin plantilla y lo dejo preparado para buscadores e IAs. Con las páginas y los canales de contacto que necesites. Desde $250.000 ARS, sitio de una página. [Ver el servicio](https://onlike.ar/geo-site.html)
+Un sitio propio, en tu dominio, armado desde tus objetivos: ordeno tu material, diseño sin plantilla y lo dejo preparado para buscadores e IAs. Con las páginas y los canales de contacto que necesites. Desde $300.000 ARS, sitio de una página. [Ver el servicio](https://onlike.ar/geo-site.html)
 
 #### Implementación de inteligencia artificial en tu negocio
 
@@ -67,7 +67,7 @@ Video: [Mi historia con el marketing turístico](https://www.tiktok.com/@lausilv
 
 **¿Cómo sé qué dicen las IAs sobre mi negocio?** Una prueba simple es preguntar por lo que ofrecés sin usar tu nombre y después buscarte por nombre. El procedimiento completo está en la nota [Buscate vos: cómo saber qué dicen las inteligencias artificiales sobre tu negocio](https://onlike.ar/buscate-vos-que-dicen-las-ias.html).
 
-**¿Cuánto cuestan los servicios?** Cómo te ve un viajero: $90.000 ARS. Sitio web a medida: desde $250.000 ARS por un sitio de una página, cuando traés el contenido base escrito. Las auditorías, mentorías, implementaciones de IA y capacitaciones se cotizan según el caso.
+**¿Cuánto cuestan los servicios?** Cómo te ve un viajero: $90.000 ARS. Sitio web a medida: desde $300.000 ARS por un sitio de una página, cuando traés el contenido base escrito. Las auditorías, mentorías, implementaciones de IA y capacitaciones se cotizan según el caso.
 
 **¿Hacés community management o gestión de redes?** No hago la gestión del día a día, pero sí dejo tus redes a punto cuando hace falta implementar: creo cuentas, ordeno perfiles e historias destacadas, armo publicaciones y doy de alta tu negocio en plataformas como Booking, a veces en varias redes a la vez. Después, en una mentoría, te enseño a seguir a vos o a tu equipo.
 
