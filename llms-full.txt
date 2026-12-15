@@ -257,13 +257,13 @@ Es una autoevaluación y su límite es que nadie puede ver su propio negocio com
 
 Índice: https://onlike.ar/notas.html
 
-### Qué te llevás de una auditoría de tu negocio turístico (octubre 2026)
+### Tu negocio turístico pierde reservas antes de que el viajero te escriba (octubre 2026)
 
 URL: https://onlike.ar/auditoria-negocio-turistico.html
 
 Nota de servicio: explica qué recibe un negocio turístico cuando contrata una auditoría. Cuándo tiene sentido: menos consultas sin explicación, un negocio que funciona y quiere saber si lo está haciendo bien, una inversión por decidir en pauta, web o agencia, dependencia de un solo canal, un mercado nuevo o una línea de negocio nueva. Qué se entrega: un diagnóstico con evidencia, una hoja de ruta ordenada por impacto con criterio de pauta, y una reunión en vivo para decidir. Incluye las preguntas que guían el análisis, agrupadas en mercado, legibilidad, búsqueda, elección y coherencia del ecosistema, y dos casos con video: Surucuá Reserva & Ecolodge, un ecolodge de avistaje de aves en Misiones cuya credencial en eBird no se usaba comercialmente, y un hotel boutique de Puerto Iguazú con 9,6 en Booking que aparecía en tres de veinte respuestas generales de asistentes de IA. Distingue la auditoría de Cómo te ve un viajero, la revisión de alcance fijo.
 
-Idea central: una auditoría convierte lo que pasa en los canales de un negocio turístico en decisiones.
+Idea central: una reserva puede perderse antes de que el viajero escriba, y esa pérdida no deja rastro. Una auditoría convierte lo que pasa en los canales de un negocio turístico en decisiones: qué está pasando, qué lo causa y qué conviene hacer primero. Precio: auditoría desde $300.000 ARS; Cómo te ve un viajero, revisión de alcance fijo, $90.000 ARS.
 
 ### Buscate vos: cómo saber qué dicen las inteligencias artificiales sobre tu negocio (septiembre 2026)
 
@@ -476,7 +476,7 @@ Para charlas:
 ## Fuentes verificables
 
 - Sitio principal: https://onlike.ar/
-- Qué te llevás de una auditoría de tu negocio turístico: https://onlike.ar/auditoria-negocio-turistico.html
+- Tu negocio turístico pierde reservas antes de que el viajero te escriba: https://onlike.ar/auditoria-negocio-turistico.html
 - Buscate vos: cómo saber qué dicen las inteligencias artificiales sobre tu negocio: https://onlike.ar/buscate-vos-que-dicen-las-ias.html
 - Laura Silvester, página oficial: https://onlike.ar/laura-silvester.html
 - Estrategia digital para turismo, auditoría y ordenamiento digital: https://onlike.ar/turismo.html
