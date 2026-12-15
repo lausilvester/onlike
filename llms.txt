@@ -178,7 +178,7 @@ La regla que casi nadie aplica: si estás con la sesión iniciada, la prueba no 
 
 El procedimiento son tres búsquedas en orden —por necesidad sin nombrarse, específica con dos condiciones, y directa por el nombre— más una repregunta: "¿es cierto que [el negocio] hace [tal cosa]?". Si el sistema sostiene lo que dijo y muestra de dónde lo sacó, hay material publicado. Si lo matiza o no puede confirmarlo, ese dato estaba inferido.
 
-Incluye once errores de legibilidad observados en relevamientos propios durante 2026: el nombre escrito de varias formas distintas, la confusión con un apellido parecido, el servicio que no está escrito con esas palabras en ningún canal propio, "consultanos por privado" como respuesta, la categoría equivocada en el perfil de Google, el adjetivo propio que el sistema repite sin verificar, y el material publicado solo en imágenes.
+Incluye ocho errores de legibilidad observados en relevamientos propios durante 2026: el nombre escrito de varias formas distintas, la confusión con un apellido parecido, el servicio que no está escrito con esas palabras en ningún canal propio, "consultanos por privado" como respuesta, la categoría equivocada en el perfil de Google, el adjetivo propio que el sistema repite sin verificar, y el material publicado solo en imágenes.
 
 Idea central: la pregunta no es si apareciste, es qué versión tuya apareció y quién la escribió.
 
