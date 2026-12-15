@@ -348,7 +348,7 @@ Datos con fuente: en el estudio de Mower (septiembre de 2026, Estados Unidos), e
 
 Límites declarados: lo de Mower son respuestas declaradas de usuarios de IA, sin viajeros de Argentina, y la empresa vende servicios de marketing a hoteles y destinos; lo de Deloitte es intención declarada sobre qué se le pide a la IA, no sobre qué se comprueba; el estudio de Málaga mide la intención de seguir un itinerario en estudiantes universitarios de España, con efecto directo no significativo, y no mide reservas; el dato de Booking lo informa la propia empresa e incluye referencias orgánicas y pagas; ningún estudio mide cuántas reservas se ganan o se pierden durante la verificación; el caso del hotel es uno solo y no mide frecuencia.
 
-### Cada consulta por WhatsApp es un dato que tu negocio no escribió (noviembre 2026)
+### ¿Cuánta información tiene que tener un negocio en internet? La suficiente para decidir sin escribirte (noviembre 2026)
 
 URL: https://onlike.ar/cuanta-informacion-necesita-un-negocio.html
 
@@ -486,7 +486,7 @@ Para charlas:
 - Notas: https://onlike.ar/notas.html
 - Cuando una IA recomienda un destino turístico, decide también qué negocios aparecen: https://onlike.ar/destinos-turisticos-inteligencia-artificial.html
 - La IA te recomendó. Ahora el viajero te va a buscar: https://onlike.ar/la-ia-te-recomendo-el-viajero-te-busca.html
-- Cada consulta por WhatsApp es un dato que tu negocio no escribió: https://onlike.ar/cuanta-informacion-necesita-un-negocio.html
+- ¿Cuánta información tiene que tener un negocio en internet? La suficiente para decidir sin escribirte: https://onlike.ar/cuanta-informacion-necesita-un-negocio.html
 - La información turística es infraestructura del destino: https://onlike.ar/informacion-turistica-infraestructura-destino.html
 - Qué contesta una IA sobre el turismo en Eldorado, Misiones: https://onlike.ar/que-contesta-la-ia-sobre-el-turismo-en-eldorado.html
 - Versión en portugués de esa nota: https://onlike.ar/pt/destinos-turisticos-inteligencia-artificial.html
