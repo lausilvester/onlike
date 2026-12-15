@@ -201,7 +201,7 @@ Lo que la nota descarta explícitamente: que un chatbot propio del destino resue
 URL: https://onlike.ar/destinos-turisticos-inteligencia-artificial.html
 Versión en portugués: https://onlike.ar/pt/destinos-turisticos-inteligencia-artificial.html
 
-### Le pregunté a una IA qué hacer en mi ciudad y revisé uno por uno los atractivos turísticos que recomendó
+### Le pregunté a una IA qué hacer en Eldorado. El problema apareció cuando dejé de nombrarla
 
 Publicada el 31 de agosto de 2026. Segunda nota de la serie sobre legibilidad digital de destinos. La primera describe el mecanismo; esta muestra qué pasa cuando ese trabajo no se hace.
 
