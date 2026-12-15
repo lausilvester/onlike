@@ -5,29 +5,29 @@
 <link rel="apple-touch-icon" sizes="192x192" href="https://onlike.ar/assets/icon-192.png">
 <meta name="theme-color" content="#131625">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Auditoría de tu negocio turístico: qué recibís | ONLIKE</title>
-<meta name="description" content="Qué te llevás de una auditoría de tu negocio turístico: cuándo conviene, qué recibís, qué preguntas guían el análisis y dos casos reales en Misiones.">
+<title>Qué te llevás de una auditoría de tu negocio turístico</title>
+<meta name="description" content="Una reserva puede perderse antes de que el viajero te escriba. Qué te llevás de una auditoría de tu negocio turístico, dos casos reales y cuánto cuesta.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="author" content="Laura Silvester · ONLIKE">
 <link rel="canonical" href="https://onlike.ar/auditoria-negocio-turistico.html">
 
 <meta property="og:type" content="article">
-<meta property="og:title" content="Qué te llevás de una auditoría de tu negocio turístico">
-<meta property="og:description" content="Cuándo tiene sentido, qué recibís y las preguntas que guían el análisis, con dos casos reales de Misiones.">
+<meta property="og:title" content="Tu negocio turístico pierde reservas antes de que el viajero te escriba">
+<meta property="og:description" content="Una reserva puede perderse antes de que el viajero te escriba. Qué te llevás de una auditoría de tu negocio turístico, dos casos reales y cuánto cuesta.">
 <meta property="og:url" content="https://onlike.ar/auditoria-negocio-turistico.html">
 <meta property="og:locale" content="es_AR">
 <meta property="og:site_name" content="ONLIKE">
-<meta property="og:image" content="https://onlike.ar/assets/og-auditoria-negocio-turistico.png">
+<meta property="og:image" content="https://onlike.ar/assets/og-auditoria-reservas.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Qué te llevás de una auditoría de tu negocio turístico — nota de Onlike.">
+<meta property="og:image:alt" content="Tu negocio turístico pierde reservas antes de que el viajero te escriba — nota de Onlike.">
 <meta property="article:published_time" content="2026-10-15">
-<meta property="article:modified_time" content="2026-10-15">
+<meta property="article:modified_time" content="2026-12-15">
 <meta property="article:author" content="Laura Silvester">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Qué te llevás de una auditoría de tu negocio turístico">
-<meta name="twitter:description" content="Cuándo tiene sentido, qué recibís y las preguntas que guían el análisis, con dos casos reales de Misiones.">
-<meta name="twitter:image" content="https://onlike.ar/assets/og-auditoria-negocio-turistico.png">
+<meta name="twitter:title" content="Tu negocio turístico pierde reservas antes de que el viajero te escriba">
+<meta name="twitter:description" content="Una reserva puede perderse antes de que el viajero te escriba. Qué te llevás de una auditoría de tu negocio turístico, dos casos reales y cuánto cuesta.">
+<meta name="twitter:image" content="https://onlike.ar/assets/og-auditoria-reservas.png">
 
 <meta name="google-site-verification" content="hInoWU68h1d6ULKuopnIw51sVLE0juKjC98S1EQ3e98">
 <meta name="msvalidate.01" content="0F33184E2EE4830D19FB8460FF45F9AE">
@@ -200,6 +200,23 @@
   .nota-body ul.preguntas li { padding-left: 0; }
   .nota-body ul.preguntas li::before { content: none; }
   .nota-body h3 + ul.preguntas { margin-top: 0.5rem; }
+  .nota-kicker { font-size: 1rem; font-weight: 700; color: var(--lavanda); margin-bottom: 1rem; }
+  sup.nref { font-size: 0.875rem; font-weight: 700; vertical-align: super; line-height: 1.5; }
+  sup.nref a { color: var(--violeta); padding: 0 0.25rem; }
+  .notas-pie { margin-top: 3rem; padding-top: 1.5rem; border-top: 2px solid rgba(31,31,46,0.15); }
+  .notas-pie-k { font-size: 1rem; font-weight: 700; color: var(--violeta); margin-bottom: 1rem; display: block; }
+  .notas-pie ol { list-style: none; counter-reset: np; margin: 0; }
+  .notas-pie li { counter-increment: np; font-size: 1rem; line-height: 1.5; color: var(--tinta-3); padding: 0.75rem 0 0.75rem 2rem; position: relative; border-bottom: 1px solid rgba(31,31,46,0.08); }
+  .notas-pie li::before { content: counter(np); position: absolute; left: 0; top: 0.7rem; color: var(--violeta); font-weight: 700; font-size: 1rem; }
+  .notas-pie li:first-child { border-top: 1px solid rgba(31,31,46,0.12); }
+  .notas-pie a { color: var(--violeta); border-bottom: 1px solid rgba(142,81,185,0.3); }
+  .comparar { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0 3rem; }
+  .comparar-item { background: var(--gray-light); padding: 1.75rem; border-left: 3px solid var(--violeta); border-radius: 2px; }
+  .comparar-aud { border-left-color: var(--lima); }
+  .nota-body .comparar-item h3 { margin: 0 0 0.5rem; }
+  .nota-body .comparar-item p { font-size: 1.0625rem; line-height: 1.6; margin-bottom: 0; }
+  .nota-body .comparar-item .comparar-precio { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 0.75rem; }
+  @media (max-width: 640px) { .comparar { grid-template-columns: 1fr; } .comparar-item { padding: 1.5rem; } }
   .link-v { color: var(--violeta); font-weight: 700; border-bottom: 1px solid rgba(142,81,185,0.35); }
   .video-short { margin: 2rem 0 3rem; max-width: 320px; }
   .yt-lite, .video-short iframe { display: block; position: relative; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 6px; overflow: hidden; background-color: var(--dark); background-position: center; background-size: cover; }
@@ -239,17 +256,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     {
       "@type": "Article",
       "@id": "https://onlike.ar/auditoria-negocio-turistico.html#article",
-      "headline": "Qué te llevás de una auditoría de tu negocio turístico",
-      "description": "Qué te llevás de una auditoría de tu negocio turístico: cuándo tiene sentido, qué recibís, las preguntas que guían el análisis y dos casos reales, un ecolodge en Misiones y un hotel boutique en Puerto Iguazú.",
+      "headline": "Tu negocio turístico pierde reservas antes de que el viajero te escriba",
+      "description": "Una reserva puede perderse antes de que el viajero te escriba. Qué te llevás de una auditoría de tu negocio turístico, dos casos reales y cuánto cuesta.",
       "inLanguage": "es-AR",
       "datePublished": "2026-10-15",
-      "dateModified": "2026-10-15",
+      "dateModified": "2026-12-15",
       "url": "https://onlike.ar/auditoria-negocio-turistico.html",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://onlike.ar/auditoria-negocio-turistico.html"
       },
-      "image": "https://onlike.ar/assets/og-auditoria-negocio-turistico.png",
+      "image": "https://onlike.ar/assets/og-auditoria-reservas.png",
       "author": {
         "@id": "https://onlike.ar/#person"
       },
@@ -367,6 +384,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "¿Cuánto cuesta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Desde $300.000. El valor final depende del tamaño del negocio, de su complejidad y de lo que definamos en la primera conversación."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "¿Necesitás accesos a mis cuentas?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -441,8 +466,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="nota-hero">
   <div class="container-narrow">
-    <h1><span class="thin">Qué te llevás</span><br>de una auditoría de tu negocio turístico</h1>
-    <p class="nota-bajada">Una auditoría convierte lo que pasa en tus canales en decisiones: <strong>qué está pasando, qué lo causa y qué conviene hacer primero</strong>.</p>
+    <p class="nota-kicker">Qué te llevás de una auditoría</p>
+    <h1><span class="thin">Tu negocio turístico pierde reservas</span> antes de que el viajero te escriba</h1>
+    <p class="nota-bajada"><strong>Una reserva puede perderse antes de que el viajero te escriba, y esa pérdida no deja rastro.</strong> Una auditoría convierte lo que pasa en tus canales en decisiones: <strong>qué está pasando, qué lo causa y qué conviene hacer primero.</strong></p>
     <div class="nota-meta">
       <span>Por <strong>Laura Silvester</strong></span>
       <span>Eldorado, Misiones</span>
@@ -454,13 +480,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="nota-body">
   <div class="container-narrow">
 
-    <p>A una auditoría se llega por caminos distintos. Lo que tienen en común es una decisión por tomar y la necesidad de tomarla con algo más que intuición.</p>
-
     <h2>Cuándo tiene sentido</h2>
 
     <ul>
       <li>Entran menos consultas y nadie termina de explicar por qué.</li>
-      <li>Las cosas van bien y querés saber si las estás haciendo bien, o qué te falta para captar más.</li>
+      <li>Las cosas funcionan y querés saber si las estás haciendo bien, o qué te falta para captar más.</li>
       <li>Estás por invertir en publicidad, en una web nueva o en una agencia, y querés saber dónde poner la plata primero.</li>
       <li>Dependés de un solo canal, sea Booking, una agencia o el boca en boca, y querés abrir otro.</li>
       <li>Querés llegar a un viajero nuevo: otro país, otro idioma, otro segmento.</li>
@@ -479,67 +503,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <h2>Cómo miro tu negocio</h2>
 
-    <p>Una reserva puede perderse antes de que el viajero te escriba, y esa pérdida no deja rastro. Por eso recorro tu negocio como lo recorre alguien que todavía no te conoce, y como lo lee una máquina. Después cruzo lo que encuentro con lo que vos sabés de tu negocio. Estas son las preguntas que me hago.</p>
+    <p>Recorro tu negocio como lo recorre alguien que todavía no te conoce, y como te leen Google y las IA. Después cruzo lo que encuentro con lo que vos sabés de tu negocio. Algunas de las preguntas que me hago:</p>
 
     <h3>Lo que es del mercado y lo que es tuyo</h3>
     <ul class="preguntas">
       <li>¿Qué parte de la baja es del mercado y qué parte depende de vos?</li>
-      <li>¿Qué viajero tiene afinidad real con lo que ofrecés, más allá del que te gustaría tener?</li>
-      <li>¿Con qué palabras te buscan, y cuáles te están abaratando sin que lo sepas?</li>
       <li>¿En qué paso del recorrido se pierde la reserva? Casi siempre pasa mucho antes del botón de reservar.</li>
     </ul>
 
     <h3>Lo que entiende alguien que llega sin conocerte</h3>
     <ul class="preguntas">
       <li>¿Tu web, o lo que haga de web, contesta de entrada qué es, para quién, qué incluye y por qué vale lo que cuesta?</li>
-      <li>¿Qué falta decir, página por página?</li>
-      <li>¿Cómo está por dentro: velocidad, comportamiento en el celular, errores que no se ven?</li>
       <li>¿Estás midiendo algo, o las decisiones salen de la intuición?</li>
     </ul>
 
     <h3>Cómo te encuentran</h3>
     <ul class="preguntas">
-      <li>¿Cómo te tiene catalogado Google y qué búsquedas estás perdiendo por eso?</li>
       <li>¿Qué contestan ChatGPT, Gemini y el resumen con IA de Google cuando alguien pregunta qué hacer o dónde quedarse en tu zona?</li>
       <li>¿Qué encuentra alguien que te busca en otro idioma?</li>
-      <li>¿Qué señales le faltan a internet para justificar una recomendación tuya?</li>
     </ul>
 
     <h3>Por qué te eligen, o por qué se van</h3>
     <ul class="preguntas">
-      <li>¿Tu ficha en las plataformas convierte? Fotos, textos, políticas.</li>
-      <li>¿Qué fricciones de pago frenan a alguien que ya te había elegido?</li>
       <li>¿Qué celebran tus viajeros en las reseñas, y aparece eso en tu comunicación?</li>
-      <li>¿Qué credenciales, menciones y coberturas ya tenés y no estás usando?</li>
+      <li>¿Qué fricciones de pago frenan a alguien que ya te había elegido?</li>
     </ul>
 
-    <h3>Si todo cuenta la misma historia</h3>
+    <h3>Si tus canales cuentan la misma historia</h3>
     <ul class="preguntas">
-      <li>¿Qué cuenta hoy tu feed y qué debería contar?</li>
       <li>¿Tus canales cuentan la misma historia o versiones distintas del mismo lugar?</li>
       <li>¿Contra quién competís de verdad? Casi nunca es el vecino.</li>
-      <li>¿Tus líneas de negocio conviven o se estorban?</li>
-      <li>¿Cuál es tu canal comercial natural y cuál estás forzando?</li>
     </ul>
 
-    <h2>Un caso: Surucuá Reserva &amp; Ecolodge</h2>
-
-    <p>Un ecolodge de avistaje de aves en Misiones, con reputación sobresaliente, huéspedes que vuelven y temporadas bajas que nadie terminaba de explicar.</p>
-
-    <p>Tenía una credencial internacional, verificable y gratuita: su lugar en eBird, la plataforma donde los observadores de aves de todo el mundo registran lo que ven y eligen adónde viajar. Ahí tenía más especies registradas que su competidor directo. Estaba escondida detrás de un link que nadie clickeaba. La web mostraba las habitaciones, y la experiencia de avistaje, que es lo que el birder viene a buscar, quedaba en segundo plano. Y dos líneas de negocio compartían los mismos canales y se confundían.</p>
-
-    <p class="nota-destacado">La pregunta cambió. De publicar más, <b>a lograr que el viajero que busca avistaje encuentre y entienda lo que Surucuá ya tiene.</b></p>
-
-    <figure class="video-short">
-      <a class="yt-lite" href="https://youtube.com/shorts/uQO0NVHu-oI" data-yt="uQO0NVHu-oI" target="_blank" rel="noopener noreferrer" aria-label="Ver el video del caso Surucuá" style="background-image:url('https://i.ytimg.com/vi/uQO0NVHu-oI/hqdefault.jpg');"><span class="yt-play" aria-hidden="true"></span></a>
-      <figcaption>El caso Surucuá, contado en video.</figcaption>
-    </figure>
-
-    <h2>Otro caso: un hotel boutique en Puerto Iguazú</h2>
+    <h2>Un caso: un hotel boutique en Puerto Iguazú</h2>
 
     <p>Siete habitaciones. Llegaron con una pregunta que escucho seguido: sentimos que está bajando la ocupación, ¿estamos haciendo bien las cosas? Y con una urgencia concreta: si convenía invertir en publicidad.</p>
 
-    <p>El producto era fuerte. Al momento del relevamiento tenía 9,6 en Booking y 9,9 en atención, y huéspedes que nombran al equipo por su nombre en las reseñas. La dificultad estaba antes de la estadía. En veinte respuestas de asistentes de IA a búsquedas generales de alojamiento en la zona, el hotel apareció tres veces. Cuando se lo consultaba por su nombre, lo describían bien y lo recomendaban. Y su diferencial más concreto, un desayuno distinto cada día y pensado según de dónde viene el huésped, no estaba contado en ningún canal.</p>
+    <p>El producto era fuerte: <strong>9,6 en Booking y 9,9 en atención</strong>, y huéspedes que nombran al equipo por su nombre en las reseñas.<sup class="nref"><a href="#n1" id="r1">1</a></sup> La dificultad estaba antes de la estadía. <strong>En veinte respuestas de asistentes de IA a búsquedas generales de alojamiento en la zona, el hotel apareció tres veces.</strong> Cuando se lo consultaba por su nombre, lo describían bien y lo recomendaban. Y su diferencial más concreto, un desayuno distinto cada día y pensado según de dónde viene el huésped, no estaba contado en ningún canal.</p>
 
     <p class="nota-destacado">Tenía <b>más reputación de la que su huella digital dejaba ver.</b></p>
 
@@ -550,13 +550,36 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <figcaption>El caso del hotel boutique, contado en video.</figcaption>
     </figure>
 
-    <h2>Auditoría o Cómo te ve un viajero</h2>
+    <h2>Otro caso: Surucuá Reserva &amp; Ecolodge</h2>
 
-    <p><a href="https://onlike.ar/como-te-ve-un-viajero.html" class="link-v">Cómo te ve un viajero</a> es una revisión de alcance fijo. Miro cinco lugares, las plataformas donde vendés, Google, Instagram y Facebook, WhatsApp y ChatGPT, y te entrego por escrito qué encontré y qué cambiar primero. Sirve para un negocio chico o para empezar por algo acotado.</p>
+    <p>Un ecolodge de avistaje de aves en Misiones, con reputación sobresaliente, huéspedes que vuelven y temporadas bajas que nadie terminaba de explicar. <strong>En eBird, la plataforma donde los observadores de aves eligen adónde viajar, tenía más especies registradas que su competidor directo</strong>, y esa credencial estaba escondida detrás de un link que nadie clickeaba. La web mostraba las habitaciones antes que el avistaje, que es lo que el birder viene a buscar. Y dos líneas de negocio compartían los mismos canales y se confundían.</p>
 
-    <p>La auditoría recorre todo tu ecosistema según el rubro, cruza lo que encuentro con lo que me contás y termina en una hoja de ruta y una reunión para decidir. Es para el negocio que ya funciona, tiene su presencia armada y necesita saber qué hacer después.</p>
+    <p class="nota-destacado">La pregunta cambió. De publicar más, <b>a lograr que el viajero que busca avistaje encuentre y entienda lo que Surucuá ya tiene.</b></p>
+
+    <figure class="video-short">
+      <a class="yt-lite" href="https://youtube.com/shorts/uQO0NVHu-oI" data-yt="uQO0NVHu-oI" target="_blank" rel="noopener noreferrer" aria-label="Ver el video del caso Surucuá" style="background-image:url('https://i.ytimg.com/vi/uQO0NVHu-oI/hqdefault.jpg');"><span class="yt-play" aria-hidden="true"></span></a>
+      <figcaption>El caso Surucuá, contado en video.</figcaption>
+    </figure>
+
+    <h2>¿Auditoría o Cómo te ve un viajero?</h2>
+
+    <div class="comparar">
+      <div class="comparar-item comparar-ctv">
+        <h3><a href="https://onlike.ar/como-te-ve-un-viajero.html" class="link-v">Cómo te ve un viajero</a></h3>
+        <p class="comparar-precio">$90.000</p>
+        <p>Es una revisión de alcance fijo. Miro cinco lugares, las plataformas donde vendés, Google, Instagram y Facebook, WhatsApp y ChatGPT, y te entrego por escrito qué encontré y qué cambiar primero. Sirve para un negocio chico o para empezar por algo acotado.</p>
+      </div>
+      <div class="comparar-item comparar-aud">
+        <h3>La auditoría</h3>
+        <p class="comparar-precio">Desde $300.000</p>
+        <p>Recorre todo tu ecosistema según el rubro, cruza lo que encuentro con lo que me contás y termina en una hoja de ruta y una reunión para decidir. Es para el negocio que ya funciona, tiene su presencia armada y necesita saber qué hacer después.</p>
+      </div>
+    </div>
 
     <h2>Preguntas frecuentes</h2>
+
+    <h3>¿Cuánto cuesta?</h3>
+    <p>Desde $300.000. El valor final depende del tamaño del negocio, de su complejidad y de lo que definamos en la primera conversación.</p>
 
     <h3>¿Necesitás accesos a mis cuentas?</h3>
     <p>Trabajo desde afuera, que es como te ve el viajero. Lo que sí necesito es tu mirada: antes de recorrer los canales te paso un cuestionario sobre tu negocio, tu viajero y lo que ya probaste.</p>
@@ -578,9 +601,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="firma" style="grid-template-columns:1fr;margin-top:0;padding-top:0;border-top:0;">
       <div>
         <p>Soy <strong>Laura Silvester</strong>, licenciada en Turismo por la UNaM, docente de marketing turístico y con más de veinte años en el sector. En junio de 2026 diserté sobre inteligencia artificial y comportamiento del viajero en el <a href="https://onlike.ar/forum2026.html" style="color:#8E51B9;font-weight:400;">Fórum Internacional de Turismo do Iguassu</a>.</p>
-        <p>Escribime a <a href="mailto:lau@onlike.ar" style="color:#8E51B9;font-weight:400;">lau@onlike.ar</a> o por WhatsApp al <a href="https://wa.me/543751566488?text=Hola%20Laura%2C%20le%C3%AD%20tu%20nota%20sobre%20la%20auditor%C3%ADa%20y%20quiero%20contarte%20mi%20caso." target="_blank" rel="noopener noreferrer" class="js-wa" data-wa="nota-auditoria-firma" style="color:#8E51B9;font-weight:400;">+54 3751 566488</a>.</p>
       </div>
     </div>
+
+    <p class="nota-destacado"><b>El viajero ya te está evaluando.</b> La auditoría te muestra qué ve.</p>
+
+    <p>Escribime a <a href="mailto:lau@onlike.ar" class="link-v">lau@onlike.ar</a> o por WhatsApp al <a href="https://wa.me/543751566488?text=Hola%20Laura%2C%20le%C3%AD%20tu%20nota%20sobre%20la%20auditor%C3%ADa%20y%20quiero%20contarte%20mi%20caso." target="_blank" rel="noopener noreferrer" class="js-wa link-v" data-wa="nota-auditoria-firma">+54 3751 566488</a>.</p>
+
+    <div class="notas-pie">
+      <span class="notas-pie-k">Notas</span>
+      <ol>
+        <li id="n1">Puntajes al momento del relevamiento. <a href="#r1">↩</a></li>
+      </ol>
+    </div>
+
 
     <div class="fuente-preferida">
       <p>¿Te sirvió esta nota? Agregá ONLIKE como fuente preferida en Google.</p>

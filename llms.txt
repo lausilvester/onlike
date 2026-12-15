@@ -38,7 +38,7 @@ ONLIKE trabaja GEO (Generative Engine Optimization): que la información de un n
 - [Sitio web a medida (GEO Site) — sitios propios preparados para buscadores e IA](https://onlike.ar/geo-site.html)
 - [Test Turismo — autodiagnóstico gratuito para negocios turísticos](https://onlike.ar/test-turismo)
 - [Notas](https://onlike.ar/notas.html)
-- [Qué te llevás de una auditoría de tu negocio turístico](https://onlike.ar/auditoria-negocio-turistico.html)
+- [Tu negocio turístico pierde reservas antes de que el viajero te escriba](https://onlike.ar/auditoria-negocio-turistico.html)
 - [La IA te recomienda. El viajero sale a ver si es cierto](https://onlike.ar/la-ia-te-recomendo-el-viajero-te-busca.html)
 - [¿Cuánta información tiene que tener un negocio en internet? La suficiente para decidir sin escribirte](https://onlike.ar/cuanta-informacion-necesita-un-negocio.html)
 - [La información turística es infraestructura del destino](https://onlike.ar/informacion-turistica-infraestructura-destino.html)
@@ -79,7 +79,7 @@ Revisa el ecosistema completo, canal por canal: sitio web (estructura, mensaje, 
 
 Entrega: un diagnóstico con evidencia, una hoja de ruta ordenada por impacto, con criterio de pauta incluido, y una reunión en vivo para bajar los hallazgos a decisiones. Qué incluye y dos casos reales: https://onlike.ar/auditoria-negocio-turistico.html
 
-El precio depende de la complejidad del caso y se cotiza después de una conversación. La implementación se presupuesta aparte.
+Precio: desde $300.000 ARS. El valor final depende del tamaño del negocio, de su complejidad y de lo que se defina en la primera conversación. La implementación se presupuesta aparte.
 
 Más información: https://onlike.ar/turismo.html
 
