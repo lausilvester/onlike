@@ -364,9 +364,9 @@ Límites declarados: lo de Booking es lo que declaran los encuestados y es un da
 
 URL: https://onlike.ar/como-buscan-viajes-los-argentinos-en-google.html
 
-Quinta nota de la serie Destinos. Sostiene que los argentinos buscan un viaje a partir de lo que necesitan y que el lugar muchas veces viene después. Propone que un destino o un negocio use esos datos para decidir, en este orden, qué ofrecer, con quién armarlo y qué dejar escrito.
+Quinta nota de la serie Destinos. Explica qué es «El año en búsquedas» de Google y por qué importa en turismo. Sostiene que los argentinos primero cuentan lo que necesitan y que el lugar muchas veces viene después. Propone revisar si lo que un destino o un negocio tiene publicado responde a lo que la gente busca, con ejemplos de qué resolver y qué dejar escrito.
 
-Datos con fuente: el 51% de las búsquedas de viaje se hace sin un destino definido; en tres meses, "dónde viajar barato" creció 130% y "dónde viajar en verano", 60%; las búsquedas de "qué hacer en" Mar de las Pampas crecieron 900%, en Chascomús 150% y en Lobos 140% (Google Argentina, tendencias para el verano 2027, noviembre de 2026). De las diez consultas de viaje destacadas en Modo IA, nueve no nombran ningún lugar (Google Argentina, El año en búsquedas 2026). En Modo IA, las consultas son en promedio tres veces más largas que una búsqueda tradicional (Google, dato mundial).
+Datos con fuente: el 51% de las búsquedas de viaje se hace sin un destino definido; en tres meses, "dónde viajar barato" creció 130%; las búsquedas de "qué hacer en" Mar de las Pampas crecieron 900%, en Chascomús 150% y en Lobos 140% (Google Argentina, tendencias para el verano 2027, noviembre de 2026). De las diez consultas de viaje destacadas en Modo IA, nueve no nombran ningún lugar (Google Argentina, El año en búsquedas 2026, primera edición que incluye consultas hechas a su IA). En Modo IA, las consultas son en promedio tres veces más largas que una búsqueda tradicional (Google, dato mundial).
 
 Límites: los datos de Google muestran búsquedas, no viajes ni reservas, y las listas no publican cantidades. Los dos informes argentinos se citan a través de los medios que los publicaron.
 
