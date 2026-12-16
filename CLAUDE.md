@@ -12,7 +12,8 @@ Este repositorio es el sitio onlike.ar de Laura Silvester y es público. Estas r
 ## Páginas y notas nuevas
 
 - Copiar la estructura de la nota más reciente, no armar una desde cero.
-- Sumar la página a `sitemap.xml`; si es una nota, también al índice de `notas.html` y a `llms.txt`.
+- Sumar la página a `sitemap.xml`; si es una nota, también al muro de `notas.html` y a `llms.txt`.
+- Cada nota nueva se entrega con su tarjeta para el muro. Antes de armarla, leer «El muro de notas» en `DISENO.md` y proponerle a Laura tres ideas de dibujo.
 - Imagen para compartir de 1200 × 630 en `assets/og-*.png`.
 - Datos estructurados completos: artículo, autora, organización, migas de pan y citas de las fuentes.
 - `<title>` de hasta 60 caracteres y descripción de 120 a 155.
