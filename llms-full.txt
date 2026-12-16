@@ -360,6 +360,18 @@ Datos con fuente: entre los viajeros argentinos encuestados por Booking.com (800
 
 Límites declarados: lo de Booking es lo que declaran los encuestados y es un dato de turismo, sin dato propio para otros rubros; lo de Stiplo son asociaciones y no causas, en una sola ciudad, "aparecer" no equivale a recomendación ni a reserva, y la empresa vende servicios de visibilidad en IA; Filieri mide percepción declarada en una muestra de conveniencia de dos universidades (Irlanda e Inglaterra), no ventas ni uso de IA. Los gráficos de ejemplo y la tabla son ilustrativos.
 
+### El viajero no quiere otra app. Quiere encontrarte (diciembre 2026)
+
+URL: https://onlike.ar/antes-de-invertir-en-una-app-turistica.html
+
+Cuarta nota de la serie Destinos. Sostiene que una app turística es un parche cuando la información del destino está dispersa, desactualizada o se contradice entre canales. El orden que propone es primero el viajero y lo que necesita resolver, después la información y al final la herramienta.
+
+Datos con fuente: en una encuesta de abril de 2026 a 4.009 viajeros de Estados Unidos (Future Partners y Miles Partnership), el 21,4% usó el sitio web oficial de un destino para planificar y el 2,7%, la app oficial. Hawái tenía 3,5 millones de dólares reservados para una app y el estudio previo, con 72 entrevistas, no encontró acuerdo sobre su propósito (2024). En Hong Kong, 23 de 31 apps del gobierno para eventos puntuales ya estaban dadas de baja al ser auditadas (datos de agosto de 2015). También analiza los casos de Copenhague, Praga y Viena.
+
+Preguntas que plantea antes de hacer una app: qué problema del viajero resuelve, en qué información se apoya y cómo se va a saber si lo resolvió. Distingue cuatro medidas: alcance, uso, tarea y resultado.
+
+Límites: la encuesta es de un solo mercado y los datos de Copenhague los publica la empresa que desarrolló la app.
+
 ### La información turística es infraestructura del destino (noviembre 2026)
 
 URL: https://onlike.ar/informacion-turistica-infraestructura-destino.html
@@ -487,6 +499,7 @@ Para charlas:
 - Cuando una IA recomienda un destino turístico, decide también qué negocios aparecen: https://onlike.ar/destinos-turisticos-inteligencia-artificial.html
 - La IA te recomienda. El viajero sale a ver si es cierto: https://onlike.ar/la-ia-te-recomendo-el-viajero-te-busca.html
 - ¿Cuánta información tiene que tener un negocio en internet? La suficiente para decidir sin escribirte: https://onlike.ar/cuanta-informacion-necesita-un-negocio.html
+- El viajero no quiere otra app. Quiere encontrarte: https://onlike.ar/antes-de-invertir-en-una-app-turistica.html
 - La información turística es infraestructura del destino: https://onlike.ar/informacion-turistica-infraestructura-destino.html
 - Qué contesta una IA sobre el turismo en Eldorado, Misiones: https://onlike.ar/que-contesta-la-ia-sobre-el-turismo-en-eldorado.html
 - Versión en portugués de esa nota: https://onlike.ar/pt/destinos-turisticos-inteligencia-artificial.html
