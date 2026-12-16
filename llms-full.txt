@@ -360,6 +360,16 @@ Datos con fuente: entre los viajeros argentinos encuestados por Booking.com (800
 
 Límites declarados: lo de Booking es lo que declaran los encuestados y es un dato de turismo, sin dato propio para otros rubros; lo de Stiplo son asociaciones y no causas, en una sola ciudad, "aparecer" no equivale a recomendación ni a reserva, y la empresa vende servicios de visibilidad en IA; Filieri mide percepción declarada en una muestra de conveniencia de dos universidades (Irlanda e Inglaterra), no ventas ni uso de IA. Los gráficos de ejemplo y la tabla son ilustrativos.
 
+### ¿Qué nos enseña Google sobre la forma en que los argentinos buscan un viaje? (diciembre 2026)
+
+URL: https://onlike.ar/como-buscan-viajes-los-argentinos-en-google.html
+
+Quinta nota de la serie Destinos. Sostiene que los argentinos buscan un viaje a partir de lo que necesitan y que el lugar muchas veces viene después. Propone que un destino o un negocio use esos datos para decidir, en este orden, qué ofrecer, con quién armarlo y qué dejar escrito.
+
+Datos con fuente: el 51% de las búsquedas de viaje se hace sin un destino definido; en tres meses, "dónde viajar barato" creció 130% y "dónde viajar en verano", 60%; las búsquedas de "qué hacer en" Mar de las Pampas crecieron 900%, en Chascomús 150% y en Lobos 140% (Google Argentina, tendencias para el verano 2027, noviembre de 2026). De las diez consultas de viaje destacadas en Modo IA, nueve no nombran ningún lugar (Google Argentina, El año en búsquedas 2026). En Modo IA, las consultas son en promedio tres veces más largas que una búsqueda tradicional (Google, dato mundial).
+
+Límites: los datos de Google muestran búsquedas, no viajes ni reservas, y las listas no publican cantidades. Los dos informes argentinos se citan a través de los medios que los publicaron.
+
 ### El viajero no quiere otra app. Quiere encontrarte (diciembre 2026)
 
 URL: https://onlike.ar/antes-de-invertir-en-una-app-turistica.html
@@ -499,6 +509,7 @@ Para charlas:
 - Cuando una IA recomienda un destino turístico, decide también qué negocios aparecen: https://onlike.ar/destinos-turisticos-inteligencia-artificial.html
 - La IA te recomienda. El viajero sale a ver si es cierto: https://onlike.ar/la-ia-te-recomendo-el-viajero-te-busca.html
 - ¿Cuánta información tiene que tener un negocio en internet? La suficiente para decidir sin escribirte: https://onlike.ar/cuanta-informacion-necesita-un-negocio.html
+- ¿Qué nos enseña Google sobre la forma en que los argentinos buscan un viaje?: https://onlike.ar/como-buscan-viajes-los-argentinos-en-google.html
 - El viajero no quiere otra app. Quiere encontrarte: https://onlike.ar/antes-de-invertir-en-una-app-turistica.html
 - La información turística es infraestructura del destino: https://onlike.ar/informacion-turistica-infraestructura-destino.html
 - Qué contesta una IA sobre el turismo en Eldorado, Misiones: https://onlike.ar/que-contesta-la-ia-sobre-el-turismo-en-eldorado.html

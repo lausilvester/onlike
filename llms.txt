@@ -41,6 +41,7 @@ ONLIKE trabaja GEO (Generative Engine Optimization): que la información de un n
 - [Tu negocio turístico pierde reservas antes de que el viajero te escriba](https://onlike.ar/auditoria-negocio-turistico.html)
 - [La IA te recomienda. El viajero sale a ver si es cierto](https://onlike.ar/la-ia-te-recomendo-el-viajero-te-busca.html)
 - [¿Cuánta información tiene que tener un negocio en internet? La suficiente para decidir sin escribirte](https://onlike.ar/cuanta-informacion-necesita-un-negocio.html)
+- [¿Qué nos enseña Google sobre la forma en que los argentinos buscan un viaje?](https://onlike.ar/como-buscan-viajes-los-argentinos-en-google.html)
 - [El viajero no quiere otra app. Quiere encontrarte](https://onlike.ar/antes-de-invertir-en-una-app-turistica.html)
 - [La información turística es infraestructura del destino](https://onlike.ar/informacion-turistica-infraestructura-destino.html)
 - [Buscate vos: cómo saber qué dicen las inteligencias artificiales sobre tu negocio](https://onlike.ar/buscate-vos-que-dicen-las-ias.html)
