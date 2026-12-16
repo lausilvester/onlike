@@ -173,7 +173,7 @@ Botones y cajas con radio de 2px. En celular, margen lateral de 1.5rem y sin scr
 - Ningún título más chico que el texto que encabeza.
 - Misma barra de menú y mismo pie que el resto.
 - `<title>` de hasta 60 caracteres y descripción de 120 a 155.
-- Sumar la página al `sitemap.xml` y, si es una nota, al índice de `notas.html` y a `llms.txt`, con su imagen de 1200 × 630 en `assets/`.
+- Sumar la página al `sitemap.xml` y, si es una nota, al muro de `notas.html` con su tarjeta (ver «El muro de notas») y a `llms.txt`, con su imagen de 1200 × 630 en `assets/`.
 
 ## Etiquetas, pastillas y mayúsculas
 
@@ -183,3 +183,91 @@ Se retiraron el 26 de noviembre de 2026, por decisión de Laura: no se usan etiq
 
 - Entre el menú y el titular de la portada: 6rem de padding arriba, que con el menú fijo deja unos 27px en escritorio y 35px en celular. Igual en todas las notas y en la página Notas.
 - Entre la portada y el cuerpo: 2rem abajo de la portada y 2rem arriba del cuerpo.
+
+## El muro de notas
+
+La página Notas es un muro de tarjetas, por decisión de Laura del 16 de diciembre de 2026. **Cada nota nueva se entrega con su tarjeta.** Laura aprueba las dos juntas.
+
+### Qué lleva la tarjeta
+
+En este orden, y nada más:
+
+1. **Imagen:** un dibujo o una foto.
+2. **Título:** el mismo de la nota, completo.
+3. **Rótulo, solo si hace falta:** una línea corta cuando el título no dice de qué trata la nota. Hoy lo lleva una sola: «Qué te llevás de una auditoría».
+4. **Fecha de publicación:** chica, en gris, debajo del título. Formato «16 dic 2026». Si salió en otro medio: «2 nov 2026, en Entorno Turístico».
+
+La fecha es la del día en que se publica, la misma que figura en la nota. No se cambia cuando la nota se actualiza.
+
+### Cómo se ordenan
+
+- De la más nueva a la más vieja. La tarjeta nueva entra primera.
+- Cada tarjeta lleva uno o más filtros: negocio turístico, destino, datos del sector.
+
+### ¿Dibujo o foto?
+
+**El dibujo es lo habitual.** La foto entra solo si cumple las tres:
+
+- Muestra el lugar o el tema de la nota.
+- Es propia y se sabe de cuándo es.
+- **Es anterior a la nota.** Una nota de agosto no lleva una foto de noviembre.
+
+Como mucho, una foto cada cuatro tarjetas. Lleva descripción para quien no la puede ver: quién está, dónde y qué se ve.
+
+### Cómo es el dibujo
+
+- **Un solo objeto que muestra la idea de la nota**, del mundo de los viajes o de la vida diaria. Ejemplos: el celular tapado por el pasto (nadie usa la app), el buzón con telarañas (no llegan consultas), el cartel al que le falta una flecha (la ciudad que la IA no nombra).
+- Se entiende sin leer el título. Si hay que explicarlo, se busca otro objeto.
+- Formas planas, sin sombras ni degradés. Sin texto, salvo el de un cartel que lo tendría en la realidad («hotel»).
+- Sin robots, cerebros, circuitos ni logos de otras empresas.
+- No repite el objeto de otra nota.
+- Dibujado en SVG, en un cuadro de 120 × 120, apoyado abajo.
+
+### Colores
+
+| Parte | Colores |
+|---|---|
+| Fondo de la tarjeta | navy `#131625`, violeta noche `#2E2A5C` o lavanda `#A08AE5` |
+| Fondo especial | lima `#C8FF00`, en una sola tarjeta cada doce |
+| Dibujo | violeta `#8E51B9`, lavanda `#A08AE5`, lila claro `#D9CCF5`, blanco roto `#ECEEF6`, navy `#131625` |
+| Acento | lima `#C8FF00`, en un solo detalle |
+| Algo que baja o falta | magenta `#FF3EBE` |
+
+- Dos tarjetas seguidas no llevan el mismo fondo.
+- Ninguna parte del dibujo lleva el color del fondo: se pierde.
+
+### Tamaños
+
+- Alto de la imagen según el dibujo: de 0,9 a 1,25 veces el ancho. Las fotos, 1,25. La variación es lo que hace que parezca un muro y no una planilla.
+- Título en 22 px (18 en el celular), peso 700 e interlineado 1.25, más cerrado que el de un h3 porque la columna es angosta. Rótulo y fecha en 16 px.
+- Cuatro columnas en la compu, dos en el celular.
+- Sin efectos en las tarjetas: al pasar el mouse solo se subraya el título.
+
+### Paso a paso para una nota nueva
+
+1. Proponer a Laura tres objetos para el dibujo, en una línea cada uno. Ella elige.
+2. Dibujarlo y armar la tarjeta.
+3. Ponerla primera en el muro (`#muro`, en `notas.html`), con sus filtros, y sumar la nota a los datos estructurados de la página (`blogPost`), con su bajada en `description`.
+4. Correr `node --test tests/muro-notas.test.mjs`: avisa si falta una tarjeta, si la fecha no coincide o si se repite un fondo.
+5. Mirar el muro completo, en compu y en celular: que no se repita el fondo y que el dibujo se distinga.
+6. Mostrársela a Laura junto con la nota.
+7. Con su OK, publicar las dos a la vez.
+
+### La tarjeta en código
+
+```html
+<article class="pin" data-g="des neg">
+  <a href="https://onlike.ar/NOTA.html">
+    <div class="tapa" style="aspect-ratio:1/1.1;background:#2E2A5C">
+      <svg viewBox="0 0 120 120" aria-hidden="true">…</svg>
+    </div>
+    <h2>Título de la nota</h2>
+    <p class="rotulo">Solo si el título no dice el tema</p>
+    <p class="fecha"><time datetime="2026-12-16">16 dic 2026</time></p>
+  </a>
+</article>
+```
+
+Filtros en `data-g`: `neg` negocio turístico, `des` destino, `dat` datos del sector.
+
+Las tarjetas van escritas en el HTML de la página, no generadas al cargar, para que las lean Google y las IA.
