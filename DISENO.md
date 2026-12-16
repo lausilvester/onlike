@@ -227,7 +227,7 @@ Como mucho, una foto cada cuatro tarjetas. Lleva descripción para quien no la p
 
 ### Estilo «Objeto con idea»
 
-Elegido por Laura el 16 de diciembre de 2026. Lo llevan las tarjetas nuevas y las que se redibujan; las anteriores se pasan de a poco.
+Elegido por Laura el 16 de diciembre de 2026. Lo llevan todas las tarjetas dibujadas del muro y las que se sumen.
 
 - **Un objeto grande:** ocupa entre la mitad y dos tercios del cuadro. Si aparece una persona, es chica y sin rasgos, para dar escala.
 - **Luz de arriba a la izquierda, siempre la misma.** La cara izquierda del objeto va en un tono más claro y la derecha en uno más oscuro. Un filete de brillo en el borde iluminado, en lila claro o blanco roto.
@@ -236,7 +236,7 @@ Elegido por Laura el 16 de diciembre de 2026. Lo llevan las tarjetas nuevas y la
 - Formas geométricas simples, con la misma curva en las esquinas. Sin contornos negros ni degradés.
 - Prueba final: achicar la tarjeta a 160 px de ancho. Si la idea no se entiende, se saca un elemento.
 
-Tonos para luces y sombras, de la misma familia: `#B4A2E6` (cara oscura del lila claro), `#7F69CC` y `#7A62C6` (sombra sobre lavanda), `#6E57B8` y `#5E4BA8` (cara oscura del violeta y juntas), `#7A42A6` (cara oscura del violeta), `#1E1B40` (sombra sobre violeta noche), `#9FCB00` (sombra sobre lima).
+Tonos para luces y sombras, de la misma familia: `#B4A2E6` (cara oscura del lila claro), `#7F69CC` y `#7A62C6` (sombra sobre lavanda), `#6E57B8` y `#5E4BA8` (cara oscura del violeta y juntas), `#7A42A6` (cara oscura del violeta), `#1E1B40` (sombra sobre violeta noche), `#0B0D18` (sombra sobre navy), `#9FCB00` (sombra sobre lima).
 
 El filtro de grano, igual en todas:
 
