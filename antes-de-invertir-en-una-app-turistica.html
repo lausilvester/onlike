@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="apple-touch-icon" sizes="192x192" href="https://onlike.ar/assets/icon-192.png">
+<meta name="theme-color" content="#131625">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Sirve hacer una app turística? Qué aprender de 5 destinos</title>
+<meta name="description" content="Una app turística puede ser un parche. Qué podemos aprender de Hawái, Hong Kong, Copenhague, Praga y Viena, y cómo se sabe si una app funcionó.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Laura Silvester · ONLIKE">
+<link rel="canonical" href="https://onlike.ar/antes-de-invertir-en-una-app-turistica.html">
+<link rel="alternate" hreflang="es-AR" href="https://onlike.ar/antes-de-invertir-en-una-app-turistica.html">
+<link rel="alternate" hreflang="x-default" href="https://onlike.ar/antes-de-invertir-en-una-app-turistica.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="El viajero no quiere otra app. Quiere encontrarte">
+<meta property="og:description" content="Una app turística puede ser un parche. Qué podemos aprender de Hawái, Hong Kong, Copenhague, Praga y Viena, y cómo se sabe si una app funcionó.">
+<meta property="og:url" content="https://onlike.ar/antes-de-invertir-en-una-app-turistica.html">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="ONLIKE">
+<meta property="og:image" content="https://onlike.ar/assets/og-apps-turisticas.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-16">
+<meta property="article:author" content="Laura Silvester">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="El viajero no quiere otra app. Quiere encontrarte">
+<meta name="twitter:description" content="Una app turística puede ser un parche. Qué podemos aprender de Hawái, Hong Kong, Copenhague, Praga y Viena, y cómo se sabe si una app funcionó.">
+<meta name="twitter:image" content="https://onlike.ar/assets/og-apps-turisticas.png">
+
+<meta name="google-site-verification" content="hInoWU68h1d6ULKuopnIw51sVLE0juKjC98S1EQ3e98">
+<meta name="msvalidate.01" content="0F33184E2EE4830D19FB8460FF45F9AE">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+  --texto-1: #ECEEF6;   /* blanco roto sobre oscuro  15,5:1 */
+
+  --texto-2: #D7DAE4;   /* secundario sobre oscuro  12,9:1 */
+  --texto-3: #AEB3C3;   /* terciario sobre oscuro    8,6:1 */
+  --tinta-2: #3A3B48;   /* secundario sobre claro   11,1:1 */
+  --tinta-3: #4A4B59;   /* terciario sobre claro     8,6:1 */
+
+    --dark: #131625; --dark-deep: #0b0d18; --lima: #C8FF00; --violeta: #8E51B9;
+    --lavanda: #A08AE5; --magenta: #FF3EBE; --white: #FFFFFF; --ink: #1F1F2E;
+    --gray-light: #F4F4F0; --font-body: 'Outfit', sans-serif; --transition: 0.22s ease; --radius: 2px;
+  }
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body { font-family: var(--font-body); background: var(--dark); color: var(--texto-1); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { text-decoration: none; color: inherit; }
+
+  header { position: fixed; top: 0; left: 0; right: 0; z-index: 100; }
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 1rem 3rem; background: rgba(255,255,255,0.98); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(19,22,37,0.08); }
+  .nav-logo img { height: 36px; width: auto; }
+  .nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
+  .nav-links a { color: var(--tinta-3); font-size: 0.875rem; font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; transition: color var(--transition); }
+  .nav-links a:hover { color: var(--dark); }
+  .nav-cta { background: var(--dark) !important; color: var(--texto-1) !important; padding: 0.5rem 1rem !important; border-radius: var(--radius); }
+  .nav-cta:hover { background: var(--lima) !important; color: var(--dark) !important; }
+  .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 0.5rem; flex-direction: column; gap: 0.25rem; }
+  .nav-toggle span { display: block; width: 22px; height: 2px; background: var(--dark); border-radius: 2px; transition: all 0.25s; }
+
+  .container { max-width: 1160px; margin: 0 auto; padding: 0 3rem; }
+  .container-narrow { max-width: 820px; margin: 0 auto; padding: 0 3rem; }
+
+  .btn-lima { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--lima); color: var(--dark); padding: 1rem 2rem; font-size: 1rem; font-weight: 700; border-radius: var(--radius); transition: all var(--transition); }
+  .btn-lima:hover { background: #B8EB00; transform: translateY(-2px); }
+  .btn-ghost { display: inline-flex; align-items: center; gap: 0.5rem; background: transparent; color: var(--texto-1); padding: 1rem 2rem; font-size: 1rem; font-weight: 400; border: 1px solid rgba(255,255,255,0.22); border-radius: var(--radius); transition: all var(--transition); }
+  .btn-ghost:hover { border-color: var(--lima); color: var(--lima); }
+
+  .s-label { display: inline-block; font-size: 1rem; font-weight: 700; margin-bottom: 1.5rem; }
+  .s-title { font-weight: 700; font-size: clamp(2.25rem, 4.8vw, 3.5rem); line-height: 1.05; letter-spacing: -0.03em; margin-bottom: 1.5rem; }
+  .s-title .thin { font-weight: 300; }
+  section { padding: 4rem 0; }
+  .sec-dark { background: var(--dark); color: var(--texto-1); }
+  .cierre { text-align: center; }
+  .cierre .s-title { max-width: 780px; margin-left: auto; margin-right: auto; font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: 1.2; }
+  .cierre-btns { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+
+  footer { background: var(--dark-deep); padding: 1.5rem 3rem; border-top: 1px solid rgba(255,255,255,0.04); }
+  .wa-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 200; display: flex; align-items: center; gap: 0.75rem; background: #25D366; color: var(--ink); padding: 0.75rem 1rem 0.75rem 1rem; border-radius: 100px; font-size: 0.875rem; font-weight: 700; box-shadow: 0 4px 20px rgba(37,211,102,0.35); transition: all var(--transition); }
+  .wa-float:hover { background: #1ebe5d; transform: translateY(-2px); }
+
+  .nota-hero { background: var(--dark); padding: 6rem 0 2rem; position: relative; overflow: hidden; }
+  .nota-hero .container-narrow { position: relative; }
+  .nota-hero h1 { font-weight: 700; font-size: clamp(1.75rem, 3.6vw, 2.75rem); line-height: 1.1; letter-spacing: -0.035em; color: var(--texto-1); margin-bottom: 1.5rem; }
+  .nota-hero h1 .thin { font-weight: 300; }
+  .nota-bajada { font-size: 1.125rem; font-weight: 300; line-height: 1.6; color: var(--texto-3); margin-bottom: 2rem; }
+  .nota-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 1rem; color: var(--texto-3); border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; }
+  .nota-meta strong { color: var(--texto-3); font-weight: 400; }
+
+  .nota-body { background: var(--white); color: var(--ink); padding: 2rem 0 4rem; }
+  .nota-body h2 { font-size: clamp(1.75rem, 3vw, 2.25rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.2; color: var(--ink); margin: 4rem 0 1.5rem; }
+  .nota-body h2:first-of-type { margin-top: 0; }
+  .nota-body p { font-size: 1.125rem; line-height: 1.6; color: var(--ink); margin-bottom: 1.5rem; }
+  .nota-body strong { color: var(--ink); font-weight: 700; }
+  .nota-body ul { list-style: none; margin: 0 0 1.5rem; }
+  .nota-body ul li { font-size: 1.125rem; line-height: 1.6; color: var(--ink); padding: 0.75rem 0 0.75rem 2rem; position: relative; border-bottom: 1px solid rgba(31,31,46,0.08); }
+  .nota-body ul li::before { content: '→'; position: absolute; left: 0; top: 0.7rem; color: var(--violeta); font-weight: 700; }
+  .nota-body ul li:first-child { border-top: 1px solid rgba(31,31,46,0.12); }
+  .nota-body .cita { font-size: 1.125rem; font-weight: 400; line-height: 1.6; color: var(--ink); margin: 2rem 0; padding-left: 1.5rem; border-left: 3px solid rgba(31,31,46,0.15); font-style: italic; }
+
+  .nota-body .nota-destacado { font-size: 1.375rem; font-weight: 300; line-height: 1.45; letter-spacing: -0.02em; color: var(--ink); margin: 3rem 0; padding-left: 1.5rem; border-left: 3px solid var(--lima); }
+  .nota-destacado b { font-weight: 700; }
+
+  .nota-body h3 { font-size: 1.375rem; font-weight: 700; line-height: 1.45; letter-spacing: -0.015em; color: var(--ink); margin: 2rem 0 1rem; }
+  .h3-destino { display: flex; align-items: flex-start; gap: 0.75rem; }
+  .bandera { flex: none; height: 20px; width: auto; margin-top: 0.375rem; border-radius: 2px; box-shadow: 0 0 0 1px rgba(31,31,46,0.2); }
+  .nota-body a.txt { color: var(--violeta); border-bottom: 1px solid rgba(142,81,185,0.3); }
+
+  sup.nref { font-size: 0.875rem; font-weight: 700; vertical-align: super; line-height: 1.5; }
+  sup.nref a { color: var(--violeta); padding: 0 0.25rem; }
+  sup.nref a:hover { border-bottom: 1px solid var(--violeta); }
+
+  .tabla-wrap { overflow-x: auto; margin: 2rem 0 1rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 1rem; min-width: 600px; }
+  caption { text-align: left; font-size: 1rem; font-weight: 700; color: var(--violeta); padding-bottom: 1rem; }
+  th { text-align: left; font-size: 1rem; font-weight: 700; color: var(--tinta-3); padding: 0.75rem 1rem 0.75rem 0; border-bottom: 1.5px solid rgba(31,31,46,0.2); }
+  th.num, td.num { text-align: right; padding-right: 0; }
+  td { padding: 0.75rem 1rem 0.75rem 0; border-bottom: 1px solid rgba(31,31,46,0.1); color: var(--tinta-2); }
+  tr.marcada th[scope="row"], tr.marcada td { background: rgba(200,255,0,0.16); }
+  tr.marcada td.num { color: var(--ink); font-weight: 700; }
+  .tabla-fuente { font-size: 0.875rem; color: var(--tinta-3); line-height: 1.5; }
+
+  figure { margin: 3rem 0; }
+  figure svg { width: 100%; height: auto; display: block; border-radius: 6px; }
+  figcaption { font-size: 1rem; line-height: 1.5; color: var(--tinta-3); margin-top: 0.75rem; }
+
+  .notas-pie { margin-top: 3rem; padding-top: 1.5rem; border-top: 2px solid rgba(31,31,46,0.15); }
+  .notas-pie-k { font-size: 1rem; font-weight: 700; color: var(--violeta); margin-bottom: 1rem; display: block; }
+  .notas-pie ol { list-style: none; counter-reset: np; margin: 0; }
+  .notas-pie li { counter-increment: np; font-size: 1rem; line-height: 1.5; color: var(--tinta-3); padding: 0.75rem 0 0.75rem 2rem; position: relative; border-bottom: 1px solid rgba(31,31,46,0.08); }
+  .notas-pie li::before { content: counter(np); position: absolute; left: 0; top: 0.7rem; color: var(--violeta); font-weight: 700; font-size: 1rem; }
+  .notas-pie li:first-child { border-top: 1px solid rgba(31,31,46,0.12); }
+  .notas-pie a { color: var(--violeta); border-bottom: 1px solid rgba(142,81,185,0.3); }
+
+  .cierre-nota { margin: 3rem 0 0; padding: 2rem 2rem; background: var(--gray-light); border-left: 3px solid var(--lima); }
+  .cierre-nota p { font-size: 1.125rem; line-height: 1.6; color: var(--tinta-2); margin-bottom: 1rem; }
+  .cierre-nota p:last-child { margin-bottom: 0; }
+  .cierre-nota a { color: var(--violeta); font-weight: 400; border-bottom: 1px solid rgba(142,81,185,0.3); }
+
+  .firma { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(31,31,46,0.12); display: grid; grid-template-columns: 96px 1fr; gap: 1.5rem; align-items: start; }
+  .firma img { width: 96px; height: 120px; object-fit: cover; border-radius: 3px; }
+  .firma p { font-size: 1rem; line-height: 1.5; color: var(--tinta-3); margin-bottom: 0.75rem; }
+  .firma strong { color: var(--ink); }
+  .firma-redes { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .firma-redes a { font-size: 1rem; font-weight: 700; padding: 0.25rem 0.75rem; border: 1px solid rgba(31,31,46,0.2); border-radius: var(--radius); color: var(--tinta-3); transition: all var(--transition); }
+  .firma-redes a:hover { background: var(--dark); border-color: var(--dark); color: var(--texto-1); }
+
+  @media (max-width: 900px) {
+    nav { padding: 0.75rem 1rem; }
+    .nav-links { display: none; }
+    .nav-toggle { display: flex; }
+    .nav-links.open { display: flex; flex-direction: column; position: fixed; top: 60px; left: 0; right: 0; background: var(--white); padding: 2rem; gap: 1.5rem; border-bottom: 1px solid rgba(19,22,37,0.08); }
+    .nav-links.open a { font-size: 1.125rem; }
+    .container, .container-narrow { padding: 0 1.5rem; }
+    section { padding: 3rem 0; }
+    .nota-hero { padding: 6rem 0 2rem; }
+    .nota-body { padding: 2rem 0 4rem; }
+    .nota-body .nota-destacado { font-size: 1.375rem; padding-left: 1rem; }
+    .cierre-nota { padding: 1.5rem 1.5rem; }
+    .firma { grid-template-columns: 1fr; gap: 1rem; }
+    .cierre-btns { flex-direction: column; align-items: stretch; }
+    .cierre-btns a { justify-content: center; }
+    .wa-float span { display: none; }
+    .wa-float { padding: 1rem; border-radius: 50%; }
+    footer { padding: 1.5rem; }
+  }
+
+  /* foco visible y movimiento reducido */
+  :focus-visible { outline: 2px solid #C8FF00; outline-offset: 3px; }
+  .nota-body :focus-visible, .idx-list :focus-visible, .sec-white :focus-visible, nav :focus-visible { outline-color: #8E51B9; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  /* Submenú de Turismo: negocios y destinos */
+  .nav-sub { position: relative; padding-bottom: 0.75rem; margin-bottom: -0.75rem; }
+  .nav-sub > a::after { content: " ▾"; font-size: 0.75em; }
+  .nav-sub-list { display: none; position: absolute; top: 100%; left: -1rem; min-width: 220px; list-style: none; margin: 0; padding: 0.75rem 1rem; background: #fff; border: 1px solid rgba(31,31,46,0.1); box-shadow: 0 8px 24px rgba(19,22,37,0.12); z-index: 300; flex-direction: column; gap: 0.75rem; }
+  .nav-sub:hover .nav-sub-list, .nav-sub:focus-within .nav-sub-list { display: flex; }
+  .nav-links.open .nav-sub { padding-bottom: 0; margin-bottom: 0; display: flex; flex-direction: column; align-items: center; }
+  .nav-links.open .nav-sub-list { display: flex; position: static; box-shadow: none; border: 0; padding: 0.75rem 0 0; min-width: 0; background: transparent; align-items: center; }
+  .nav-links.open .nav-sub-list a { font-size: 1rem; }
+</style>
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PN327WB');</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://onlike.ar/antes-de-invertir-en-una-app-turistica.html#article",
+      "headline": "El viajero no quiere otra app. Quiere encontrarte",
+      "description": "Una app turística puede ser un parche. Qué podemos aprender de Hawái, Hong Kong, Copenhague, Praga y Viena, y cómo se sabe si una app funcionó.",
+      "inLanguage": "es-AR",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "url": "https://onlike.ar/antes-de-invertir-en-una-app-turistica.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://onlike.ar/antes-de-invertir-en-una-app-turistica.html"
+      },
+      "image": "https://onlike.ar/assets/og-apps-turisticas.png",
+      "author": {
+        "@id": "https://onlike.ar/#person"
+      },
+      "publisher": {
+        "@id": "https://onlike.ar/#organization"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Apps turísticas"
+        },
+        {
+          "@type": "Thing",
+          "name": "Destinos turísticos"
+        },
+        {
+          "@type": "Thing",
+          "name": "Información turística"
+        },
+        {
+          "@type": "Thing",
+          "name": "Comportamiento del viajero"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Future Partners y Miles Partnership, Technology Trends: The State of the American Traveler, abril de 2026. Encuesta a 4.009 viajeros de Estados Unidos",
+          "url": "https://www.milespartnership.com/sites/default/files/2026-06/Miles%20x%20Future%20Partners%20Technology%20Trends%20Slide%20Deck.pdf"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Sassato Consulting para la Hawaiʻi Tourism Authority, Research and Feasibility Report on the Development of a Hawaii Smart Tourism App, diciembre de 2024",
+          "url": "https://hta.hawaii.gov/wp-content/uploads/2026/07/handout-14a-full-report-smart-tourism-app.pdf"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Audit Commission de Hong Kong, Director of Audit's Report No. 66, capítulo 8, abril de 2016, párrafos 5.5 a 5.14. Datos de agosto de 2015",
+          "url": "https://www.aud.gov.hk/pdf_e/e66ch08.pdf"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Knowit, empresa que desarrolló la app, caso Copenhagen Visitor Service",
+          "url": "https://www.knowit.eu/cases/new-app-inspires-copenhagens-many-visitors-to-discover-the-city-on-their-own-and-supports-responsible-tourism"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Prague City Tourism, comunicado del 17 de diciembre de 2025",
+          "url": "https://praguecitytourism.com/interest-in-the-prague-visitor-pass-continues-to-grow-more-than-50000-users-in-2025"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "WienTourismus, comunicado del 22 de agosto de 2024. Primer semestre de 2024",
+          "url": "https://presse.wien.gv.at/presse/2024/08/22/wientourismus-app-ivie-laedt-zu-neuen-graetzel-spaziergaengen"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Google Search Central, AI features and your website",
+          "url": "https://developers.google.com/search/docs/appearance/ai-features"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://onlike.ar/#person",
+      "name": "Laura Silvester",
+      "givenName": "Laura",
+      "familyName": "Silvester",
+      "url": "https://onlike.ar/laura-silvester.html",
+      "mainEntityOfPage": {
+        "@id": "https://onlike.ar/laura-silvester.html"
+      },
+      "image": "https://onlike.ar/assets/foto-lau.jpg",
+      "jobTitle": "Consultora en estrategia digital y GEO",
+      "description": "Laura Silvester es Licenciada en Turismo por la Universidad Nacional de Misiones y fundadora de ONLIKE, consultoría de estrategia y posicionamiento digital con base en Eldorado, Misiones, Argentina. Trabaja en GEO —posicionamiento en sistemas de inteligencia artificial generativa— aplicado a negocios turísticos y profesionales independientes. Da clases de nivel superior desde 2011. Más de veinte años en el sector turístico, con experiencia en gerencia hotelera.",
+      "email": "lau@onlike.ar",
+      "telephone": "+543751566488",
+      "knowsLanguage": [
+        "es",
+        "pt",
+        "en"
+      ],
+      "nationality": {
+        "@type": "Country",
+        "name": "Argentina"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Eldorado",
+          "addressRegion": "Misiones",
+          "addressCountry": "AR"
+        }
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidad Nacional de Misiones",
+        "alternateName": "UNaM",
+        "sameAs": "https://www.unam.edu.ar/"
+      },
+      "worksFor": {
+        "@id": "https://onlike.ar/#organization"
+      },
+      "knowsAbout": [
+        "Generative Engine Optimization",
+        "Posicionamiento en inteligencias artificiales generativas",
+        "Comportamiento del viajero",
+        "Marketing turístico",
+        "Legibilidad digital de destinos turísticos",
+        "SEO",
+        "Gestión hotelera"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/lausilvester/",
+        "https://www.instagram.com/lausilvester",
+        "https://www.tiktok.com/@lausilvester",
+        "https://facebook.com/onlike.ar",
+        "https://github.com/lausilvester"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://onlike.ar/#organization",
+      "name": "ONLIKE",
+      "url": "https://onlike.ar/",
+      "logo": "https://onlike.ar/assets/logo-onlike.png",
+      "email": "lau@onlike.ar",
+      "telephone": "+543751566488",
+      "founder": {
+        "@id": "https://onlike.ar/#person"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Eldorado",
+        "addressRegion": "Misiones",
+        "addressCountry": "AR"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Argentina"
+      },
+      "sameAs": [
+        "https://www.instagram.com/onlike.ar",
+        "https://facebook.com/onlike.ar"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://onlike.ar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Notas",
+          "item": "https://onlike.ar/notas.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "El viajero no quiere otra app. Quiere encontrarte"
+        }
+      ],
+      "@id": "https://onlike.ar/antes-de-invertir-en-una-app-turistica.html#breadcrumb"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://onlike.ar/#website",
+      "url": "https://onlike.ar/",
+      "name": "ONLIKE",
+      "inLanguage": "es-AR",
+      "publisher": {
+        "@id": "https://onlike.ar/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PN327WB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<header role="banner">
+  <nav role="navigation" aria-label="Navegación principal">
+    <a href="https://onlike.ar/" class="nav-logo" aria-label="ONLIKE — Ir al inicio">
+      <img src="https://onlike.ar/assets/logo-onlike.png" alt="Logo ONLIKE" height="36">
+    </a>
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="https://onlike.ar/">Inicio</a></li>
+      <li class="nav-sub"><a href="https://onlike.ar/turismo.html" aria-haspopup="true">Turismo</a><ul class="nav-sub-list"><li><a href="https://onlike.ar/turismo.html">Negocios turísticos</a></li><li><a href="https://onlike.ar/destinos.html">Destinos</a></li></ul></li>
+      <li><a href="https://onlike.ar/geo-site.html">Sitio Web</a></li>
+      <li><a href="https://onlike.ar/notas.html">Notas</a></li>
+      <li><a href="https://onlike.ar/test-turismo">Test gratis</a></li>
+      <li><a href="https://onlike.ar/laura-silvester.html">Sobre mí</a></li>
+      <li><a href="https://wa.me/543751566488?text=Hola%20Laura%2C%20te%20escribo%20desde%20la%20nota%20sobre%20apps%20tur%C3%ADsticas." target="_blank" rel="noopener noreferrer" class="nav-cta js-wa" data-wa="nota-apps-turisticas-nav">Escribime</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Abrir menú de navegación">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="main" role="main">
+<article>
+
+<div class="nota-hero">
+  <div class="container-narrow">
+    <h1><span class="thin">El viajero no quiere otra app.</span> Quiere encontrarte</h1>
+    <p class="nota-bajada">Una app turística es un parche cuando la información del destino está desordenada. Qué podemos aprender de cinco destinos antes de hacer una.</p>
+    <div class="nota-meta">
+      <span>Por <strong>Laura Silvester</strong></span>
+      <span>Eldorado, Misiones</span>
+      <span><time datetime="2026-12-16">16 de diciembre de 2026</time></span>
+    </div>
+  </div>
+</div>
+
+<div class="nota-body">
+  <div class="container-narrow">
+
+    <p>Con el lanzamiento de otra app turística me puse a pensar: <strong>¿todavía creemos que una app es la solución?</strong> Si la información de un destino está dispersa, desactualizada o se contradice entre canales, la app suma un lugar más donde buscar y deja todo lo demás como estaba. <strong>Es un parche, no una solución.</strong></p>
+
+    <p>El viajero ya lo muestra con lo que hace: el <strong>21,4%</strong> usa el sitio web oficial del destino para planificar su viaje, y apenas el <strong>2,7%</strong> usa la app oficial.<sup class="nref"><a href="#n1" id="r1" aria-label="Nota 1">1</a></sup> También busca en Google, en el mapa, en las redes y, cada vez más, en <a href="https://onlike.ar/la-ia-te-recomendo-el-viajero-te-busca.html" class="txt">una inteligencia artificial</a>. Muchos nunca entran a la web del destino, pero leen respuestas que salen de ahí. <strong>Hay que estar donde el viajero ya está buscando</strong>, y la web es la que alimenta esos lugares.</p>
+
+    <p>El que guía la solución tiene que ser el viajero y lo que necesita resolver. Después viene la información, que es <a href="https://onlike.ar/informacion-turistica-infraestructura-destino.html" class="txt">infraestructura del destino</a>, y recién al final la herramienta, que puede ser una app, una web o un asistente con inteligencia artificial. <strong>Cuando se arranca por la herramienta, el destino termina buscándole un uso a algo que ya pagó.</strong></p>
+
+    <h2>Qué podemos aprender de Hawái, Hong Kong, Copenhague, Praga y Viena</h2>
+
+    <h3 class="h3-destino"><svg class="bandera" viewBox="0 0 190 100" width="38" height="20" aria-hidden="true" focusable="false"><rect width="190" height="100" fill="#fff"/><rect y="0.00" width="190" height="7.69" fill="#B22234"/><rect y="15.38" width="190" height="7.69" fill="#B22234"/><rect y="30.77" width="190" height="7.69" fill="#B22234"/><rect y="46.15" width="190" height="7.69" fill="#B22234"/><rect y="61.54" width="190" height="7.69" fill="#B22234"/><rect y="76.92" width="190" height="7.69" fill="#B22234"/><rect y="92.31" width="190" height="7.69" fill="#B22234"/><rect width="76" height="53.85" fill="#3C3B6E"/><path fill="#fff" d="M6.33,2.28L7.03,4.43L9.28,4.43L7.46,5.75L8.16,7.89L6.33,6.57L4.51,7.89L5.21,5.75L3.39,4.43L5.64,4.43ZM19.00,2.28L19.70,4.43L21.95,4.43L20.13,5.75L20.82,7.89L19.00,6.57L17.18,7.89L17.87,5.75L16.05,4.43L18.30,4.43ZM31.67,2.28L32.36,4.43L34.61,4.43L32.79,5.75L33.49,7.89L31.67,6.57L29.84,7.89L30.54,5.75L28.72,4.43L30.97,4.43ZM44.33,2.28L45.03,4.43L47.28,4.43L45.46,5.75L46.16,7.89L44.33,6.57L42.51,7.89L43.21,5.75L41.39,4.43L43.64,4.43ZM57.00,2.28L57.70,4.43L59.95,4.43L58.13,5.75L58.82,7.89L57.00,6.57L55.18,7.89L55.87,5.75L54.05,4.43L56.30,4.43ZM69.67,2.28L70.36,4.43L72.61,4.43L70.79,5.75L71.49,7.89L69.67,6.57L67.84,7.89L68.54,5.75L66.72,4.43L68.97,4.43ZM12.67,7.67L13.36,9.81L15.61,9.81L13.79,11.14L14.49,13.28L12.67,11.95L10.84,13.28L11.54,11.14L9.72,9.81L11.97,9.81ZM25.33,7.67L26.03,9.81L28.28,9.81L26.46,11.14L27.16,13.28L25.33,11.95L23.51,13.28L24.21,11.14L22.39,9.81L24.64,9.81ZM38.00,7.67L38.70,9.81L40.95,9.81L39.13,11.14L39.82,13.28L38.00,11.95L36.18,13.28L36.87,11.14L35.05,9.81L37.30,9.81ZM50.67,7.67L51.36,9.81L53.61,9.81L51.79,11.14L52.49,13.28L50.67,11.95L48.84,13.28L49.54,11.14L47.72,9.81L49.97,9.81ZM63.33,7.67L64.03,9.81L66.28,9.81L64.46,11.14L65.16,13.28L63.33,11.95L61.51,13.28L62.21,11.14L60.39,9.81L62.64,9.81ZM6.33,13.05L7.03,15.20L9.28,15.20L7.46,16.52L8.16,18.66L6.33,17.34L4.51,18.66L5.21,16.52L3.39,15.20L5.64,15.20ZM19.00,13.05L19.70,15.20L21.95,15.20L20.13,16.52L20.82,18.66L19.00,17.34L17.18,18.66L17.87,16.52L16.05,15.20L18.30,15.20ZM31.67,13.05L32.36,15.20L34.61,15.20L32.79,16.52L33.49,18.66L31.67,17.34L29.84,18.66L30.54,16.52L28.72,15.20L30.97,15.20ZM44.33,13.05L45.03,15.20L47.28,15.20L45.46,16.52L46.16,18.66L44.33,17.34L42.51,18.66L43.21,16.52L41.39,15.20L43.64,15.20ZM57.00,13.05L57.70,15.20L59.95,15.20L58.13,16.52L58.82,18.66L57.00,17.34L55.18,18.66L55.87,16.52L54.05,15.20L56.30,15.20ZM69.67,13.05L70.36,15.20L72.61,15.20L70.79,16.52L71.49,18.66L69.67,17.34L67.84,18.66L68.54,16.52L66.72,15.20L68.97,15.20ZM12.67,18.44L13.36,20.58L15.61,20.58L13.79,21.90L14.49,24.05L12.67,22.72L10.84,24.05L11.54,21.90L9.72,20.58L11.97,20.58ZM25.33,18.44L26.03,20.58L28.28,20.58L26.46,21.90L27.16,24.05L25.33,22.72L23.51,24.05L24.21,21.90L22.39,20.58L24.64,20.58ZM38.00,18.44L38.70,20.58L40.95,20.58L39.13,21.90L39.82,24.05L38.00,22.72L36.18,24.05L36.87,21.90L35.05,20.58L37.30,20.58ZM50.67,18.44L51.36,20.58L53.61,20.58L51.79,21.90L52.49,24.05L50.67,22.72L48.84,24.05L49.54,21.90L47.72,20.58L49.97,20.58ZM63.33,18.44L64.03,20.58L66.28,20.58L64.46,21.90L65.16,24.05L63.33,22.72L61.51,24.05L62.21,21.90L60.39,20.58L62.64,20.58ZM6.33,23.82L7.03,25.97L9.28,25.97L7.46,27.29L8.16,29.43L6.33,28.11L4.51,29.43L5.21,27.29L3.39,25.97L5.64,25.97ZM19.00,23.82L19.70,25.97L21.95,25.97L20.13,27.29L20.82,29.43L19.00,28.11L17.18,29.43L17.87,27.29L16.05,25.97L18.30,25.97ZM31.67,23.82L32.36,25.97L34.61,25.97L32.79,27.29L33.49,29.43L31.67,28.11L29.84,29.43L30.54,27.29L28.72,25.97L30.97,25.97ZM44.33,23.82L45.03,25.97L47.28,25.97L45.46,27.29L46.16,29.43L44.33,28.11L42.51,29.43L43.21,27.29L41.39,25.97L43.64,25.97ZM57.00,23.82L57.70,25.97L59.95,25.97L58.13,27.29L58.82,29.43L57.00,28.11L55.18,29.43L55.87,27.29L54.05,25.97L56.30,25.97ZM69.67,23.82L70.36,25.97L72.61,25.97L70.79,27.29L71.49,29.43L69.67,28.11L67.84,29.43L68.54,27.29L66.72,25.97L68.97,25.97ZM12.67,29.21L13.36,31.35L15.61,31.35L13.79,32.67L14.49,34.82L12.67,33.49L10.84,34.82L11.54,32.67L9.72,31.35L11.97,31.35ZM25.33,29.21L26.03,31.35L28.28,31.35L26.46,32.67L27.16,34.82L25.33,33.49L23.51,34.82L24.21,32.67L22.39,31.35L24.64,31.35ZM38.00,29.21L38.70,31.35L40.95,31.35L39.13,32.67L39.82,34.82L38.00,33.49L36.18,34.82L36.87,32.67L35.05,31.35L37.30,31.35ZM50.67,29.21L51.36,31.35L53.61,31.35L51.79,32.67L52.49,34.82L50.67,33.49L48.84,34.82L49.54,32.67L47.72,31.35L49.97,31.35ZM63.33,29.21L64.03,31.35L66.28,31.35L64.46,32.67L65.16,34.82L63.33,33.49L61.51,34.82L62.21,32.67L60.39,31.35L62.64,31.35ZM6.33,34.59L7.03,36.73L9.28,36.73L7.46,38.06L8.16,40.20L6.33,38.88L4.51,40.20L5.21,38.06L3.39,36.73L5.64,36.73ZM19.00,34.59L19.70,36.73L21.95,36.73L20.13,38.06L20.82,40.20L19.00,38.88L17.18,40.20L17.87,38.06L16.05,36.73L18.30,36.73ZM31.67,34.59L32.36,36.73L34.61,36.73L32.79,38.06L33.49,40.20L31.67,38.88L29.84,40.20L30.54,38.06L28.72,36.73L30.97,36.73ZM44.33,34.59L45.03,36.73L47.28,36.73L45.46,38.06L46.16,40.20L44.33,38.88L42.51,40.20L43.21,38.06L41.39,36.73L43.64,36.73ZM57.00,34.59L57.70,36.73L59.95,36.73L58.13,38.06L58.82,40.20L57.00,38.88L55.18,40.20L55.87,38.06L54.05,36.73L56.30,36.73ZM69.67,34.59L70.36,36.73L72.61,36.73L70.79,38.06L71.49,40.20L69.67,38.88L67.84,40.20L68.54,38.06L66.72,36.73L68.97,36.73ZM12.67,39.98L13.36,42.12L15.61,42.12L13.79,43.44L14.49,45.58L12.67,44.26L10.84,45.58L11.54,43.44L9.72,42.12L11.97,42.12ZM25.33,39.98L26.03,42.12L28.28,42.12L26.46,43.44L27.16,45.58L25.33,44.26L23.51,45.58L24.21,43.44L22.39,42.12L24.64,42.12ZM38.00,39.98L38.70,42.12L40.95,42.12L39.13,43.44L39.82,45.58L38.00,44.26L36.18,45.58L36.87,43.44L35.05,42.12L37.30,42.12ZM50.67,39.98L51.36,42.12L53.61,42.12L51.79,43.44L52.49,45.58L50.67,44.26L48.84,45.58L49.54,43.44L47.72,42.12L49.97,42.12ZM63.33,39.98L64.03,42.12L66.28,42.12L64.46,43.44L65.16,45.58L63.33,44.26L61.51,45.58L62.21,43.44L60.39,42.12L62.64,42.12ZM6.33,45.36L7.03,47.50L9.28,47.50L7.46,48.83L8.16,50.97L6.33,49.65L4.51,50.97L5.21,48.83L3.39,47.50L5.64,47.50ZM19.00,45.36L19.70,47.50L21.95,47.50L20.13,48.83L20.82,50.97L19.00,49.65L17.18,50.97L17.87,48.83L16.05,47.50L18.30,47.50ZM31.67,45.36L32.36,47.50L34.61,47.50L32.79,48.83L33.49,50.97L31.67,49.65L29.84,50.97L30.54,48.83L28.72,47.50L30.97,47.50ZM44.33,45.36L45.03,47.50L47.28,47.50L45.46,48.83L46.16,50.97L44.33,49.65L42.51,50.97L43.21,48.83L41.39,47.50L43.64,47.50ZM57.00,45.36L57.70,47.50L59.95,47.50L58.13,48.83L58.82,50.97L57.00,49.65L55.18,50.97L55.87,48.83L54.05,47.50L56.30,47.50ZM69.67,45.36L70.36,47.50L72.61,47.50L70.79,48.83L71.49,50.97L69.67,49.65L67.84,50.97L68.54,48.83L66.72,47.50L68.97,47.50Z"/></svg><span>Hawái: definir para qué antes de desarrollar la app</span></h3>
+
+    <p>En 2024 Hawái tenía <strong>3,5 millones de dólares</strong> reservados para una app de turismo. Antes de hacerla encargó un estudio, que entrevistó a 72 referentes del sector, del gobierno y de la comunidad, y no había acuerdo: unos querían ordenar el flujo de visitantes, otros cuidar la cultura local.<sup class="nref"><a href="#n2" id="r2" aria-label="Nota 2">2</a></sup> <strong>La plata estaba y faltaba el propósito.</strong></p>
+
+    <p>Cuando una app tiene que conformar a todos los que opinan en la reunión, termina haciendo de todo un poco. El mismo estudio miró qué apps funcionan y encontró que les va mejor a las que resuelven algo puntual, como reservar u orientarse. La recomendación fue empezar por pocas funciones, probarlas con gente real y recién después sumar otras.</p>
+
+    <h3 class="h3-destino"><svg class="bandera" viewBox="0 0 90 60" width="30" height="20" aria-hidden="true" focusable="false"><rect width="90" height="60" fill="#DE2910"/><g fill="#fff"><g transform="rotate(0 45 30)"><path d="M45 29C38 25 35 17 39 11C42 6.500 49 7 51 12C53 17 47 20 46.500 29Z"/></g><g transform="rotate(72 45 30)"><path d="M45 29C38 25 35 17 39 11C42 6.500 49 7 51 12C53 17 47 20 46.500 29Z"/></g><g transform="rotate(144 45 30)"><path d="M45 29C38 25 35 17 39 11C42 6.500 49 7 51 12C53 17 47 20 46.500 29Z"/></g><g transform="rotate(216 45 30)"><path d="M45 29C38 25 35 17 39 11C42 6.500 49 7 51 12C53 17 47 20 46.500 29Z"/></g><g transform="rotate(288 45 30)"><path d="M45 29C38 25 35 17 39 11C42 6.500 49 7 51 12C53 17 47 20 46.500 29Z"/></g></g><g fill="none" stroke="#DE2910" stroke-width=".8"><path transform="rotate(0 45 30)" d="M45.500 27C43 22 43 17 45.500 13"/><path transform="rotate(72 45 30)" d="M45.500 27C43 22 43 17 45.500 13"/><path transform="rotate(144 45 30)" d="M45.500 27C43 22 43 17 45.500 13"/><path transform="rotate(216 45 30)" d="M45.500 27C43 22 43 17 45.500 13"/><path transform="rotate(288 45 30)" d="M45.500 27C43 22 43 17 45.500 13"/></g></svg><span>Hong Kong: pensar cuánto va a durar</span></h3>
+
+    <p>El gobierno de Hong Kong había hecho 31 apps para eventos puntuales y, cuando las auditaron, <strong>23 ya estaban dadas de baja</strong>.<sup class="nref"><a href="#n3" id="r3" aria-label="Nota 3">3</a></sup> Un festival de ópera tuvo una app en 2012, que sumó 608 descargas, y al año siguiente hizo otra.</p>
+
+    <p>Todo eso se desarrolló, se pagó y se apagó. Por eso su guía oficial les pide a los organismos que piensen qué puede hacer una app por quien la usa, que no la hagan solo por hacerla y que la den de baja si no cumple su objetivo. <strong>El costo de una app sigue después del lanzamiento</strong>, y la decisión incluye quién la va a mantener y qué queda para el destino el día que se apague.</p>
+
+    <h3 class="h3-destino"><svg class="bandera" viewBox="0 0 37 28" width="26" height="20" aria-hidden="true" focusable="false"><rect width="37" height="28" fill="#C8102E"/><path d="M12 0h4v28h-4zM0 12h37v4H0z" fill="#fff"/></svg><span>Copenhague: cargar la información una sola vez</span></h3>
+
+    <p>La app de Copenhague toma sus contenidos de la base turística común de Dinamarca. <strong>La información se carga y se corrige en un solo lugar</strong>, y desde ahí sale a todos los canales. Si un museo cambia algo, nadie tiene que acordarse de actualizarlo también en la app.</p>
+
+    <p>Quienes la usan vuelven a abrirla casi tres veces, en estadías que promedian tres días, y en un año el mapa sumó más de 400.000 interacciones.<sup class="nref"><a href="#n4" id="r4" aria-label="Nota 4">4</a></sup> La app extiende el trabajo de la oficina de informes: atiende a quien prefiere recorrer por su cuenta.</p>
+
+    <h3 class="h3-destino"><svg class="bandera" viewBox="0 0 90 60" width="30" height="20" aria-hidden="true" focusable="false"><rect width="90" height="60" fill="#fff"/><path d="M0 30h90v30H0z" fill="#D7141A"/><path d="M0 0l45 30L0 60z" fill="#11457E"/></svg><span>Praga: resolver algo concreto</span></h3>
+
+    <p>En Praga la app lleva adentro el pase turístico, que incluye el transporte público y la entrada a más de cien atractivos y experiencias. <strong>El producto es el pase, y la app es una manera de llevarlo.</strong> En 2025 lo compraron más de 50.000 visitantes: la mitad eligió la versión digital, y la otra mitad lo usó sin depender del teléfono.</p>
+
+    <p>Quienes lo compraron entraron, en promedio, a <strong>ocho atractivos</strong>, y también salieron del centro para conocer el zoológico o el jardín botánico.<sup class="nref"><a href="#n5" id="r5" aria-label="Nota 5">5</a></sup> Eso es gente recorriendo la ciudad, y dice mucho más que un número de descargas.</p>
+
+    <h3 class="h3-destino"><svg class="bandera" viewBox="0 0 90 60" width="30" height="20" aria-hidden="true" focusable="false"><rect width="90" height="60" fill="#C8102E"/><path d="M0 20h90v20H0z" fill="#fff"/></svg><span>Viena: responder a un objetivo de la ciudad</span></h3>
+
+    <p>Viena quería que los visitantes se repartieran por barrios que no salen en la postal, y la app nació para eso, con recorridos a pie armados por la oficina de turismo. En seis meses, sus 24 recorridos y guías sumaron <strong>120.000 clics</strong>.<sup class="nref"><a href="#n6" id="r6" aria-label="Nota 6">6</a></sup> Como el objetivo estaba claro desde el principio, también estaba claro qué mirar después.</p>
+
+    <p>Los recorridos están publicados además en el sitio oficial, así que los encuentra cualquiera, se haya bajado la app o no. Las que funcionan comparten <strong>un propósito definido y una información cuidada, que también vive en la web</strong>, porque de ahí la toman Google y <a href="https://onlike.ar/destinos-turisticos-inteligencia-artificial.html" class="txt">sus respuestas con inteligencia artificial</a>.<sup class="nref"><a href="#n7" id="r7" aria-label="Nota 7">7</a></sup></p>
+
+    <h2>Cómo se sabe si una app turística funcionó</h2>
+
+    <p><strong>Las descargas miden alcance, y el alcance es apenas el principio.</strong> Lo que sigue es el uso, es decir, cuántos la abrieron durante el viaje. Después viene la tarea, si pudieron orientarse, entrar a un museo o recibir una alerta. Al final está el resultado, si se cumplió el objetivo que justificó la inversión, sea repartir visitantes o ayudar a los prestadores a vender. Una app de alertas con pocos usuarios puede valer más que una con miles de descargas y ninguna tarea resuelta.</p>
+
+    <figure>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="u1t u1d" font-family="Outfit, sans-serif">
+        <title id="u1t">Qué mide cada cosa en una app turística</title>
+        <desc id="u1d">Cuatro escalones. Uno, alcance: cuánta gente la descargó. Dos, uso: cuántos la abrieron durante el viaje. Tres, tarea: si pudieron hacer lo que necesitaban. Cuatro, resultado: si se cumplió el objetivo de la inversión.</desc>
+        <rect x="0" y="0" width="640" height="640" rx="2" fill="#131625"/>
+        <text x="40" y="76" font-size="38" letter-spacing="-0.8" fill="#ECEEF6" font-weight="300">Qué mide</text>
+        <text x="40" y="120" font-size="38" letter-spacing="-0.8" fill="#ECEEF6" font-weight="700">cada cosa</text>
+        <rect x="40" y="152" width="488" height="94" rx="2" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.3"/>
+        <text x="62" y="193" font-size="27" font-weight="700" fill="#ECEEF6">1 · Alcance</text>
+        <text x="62" y="225" font-size="23" font-weight="400" fill="#D7DAE4">cuánta gente la descargó</text>
+        <rect x="64" y="260" width="488" height="94" rx="2" fill="#FFFFFF" fill-opacity="0.05" stroke="#A08AE5"/>
+        <text x="86" y="301" font-size="27" font-weight="700" fill="#ECEEF6">2 · Uso</text>
+        <text x="86" y="333" font-size="23" font-weight="400" fill="#D7DAE4">cuántos la abrieron durante el viaje</text>
+        <rect x="88" y="368" width="488" height="94" rx="2" fill="#FFFFFF" fill-opacity="0.05" stroke="#A08AE5"/>
+        <text x="110" y="409" font-size="27" font-weight="700" fill="#ECEEF6">3 · Tarea</text>
+        <text x="110" y="441" font-size="23" font-weight="400" fill="#D7DAE4">si pudieron hacer lo que necesitaban</text>
+        <rect x="112" y="476" width="488" height="94" rx="2" fill="#C8FF00"/>
+        <text x="134" y="517" font-size="27" font-weight="700" fill="#131625">4 · Resultado</text>
+        <text x="134" y="549" font-size="23" font-weight="400" fill="#131625">si se cumplió el objetivo</text>
+        <text x="600" y="614" font-size="20" font-weight="700" fill="#C8FF00" text-anchor="end">onlike.ar</text>
+      </svg>
+    </figure>
+
+    <h2>Qué responder antes de hacer una app turística</h2>
+
+    <p><strong>Qué problema del viajero resuelve, en qué información se apoya y cómo se va a saber si lo resolvió.</strong> Si falta una de las tres respuestas, todavía no es momento de hacerla. También ayuda imaginar que la app desaparece mañana: si el viajero se arregla igual con lo que ya usa, la inversión tiene que ir a otro lado.</p>
+
+    <p>Entiendo que un desarrollo tecnológico se lance sin estar en su punto óptimo y se ajuste con el uso. <strong>Lo inadmisible es que salga con fotos que no son del destino o con información que no representa ni el 10% de lo que el lugar ofrece.</strong> ¿Qué estamos lanzando y difundiendo cuando le acercamos al turista una herramienta que no está mínimamente completa ni funciona como debería? Se puede empezar con pocas funciones, como le recomendaron a Hawái, pero con información completa y correcta. Para el viajero no hay versión de prueba: si no encuentra lo que busca, se lleva esa imagen del destino.</p>
+
+    <p>Una app se presenta, se fotografía y se aplaude. Ordenar la información de un destino no tiene acto de inauguración, y <strong>es lo que hace que todo lo demás funcione</strong>. Ojalá el próximo lanzamiento que aplaudamos sea el de un destino que empezó por ahí.</p>
+
+    <div class="cierre-nota">
+      <p><a href="https://onlike.ar/destinos.html">Trabajo ese paso previo con destinos, cámaras y grupos de prestadores</a>: cómo busca y decide el viajero, cómo está hoy la información del lugar y qué herramienta hace falta. Si tenés una inversión digital en carpeta, escribime a <a href="mailto:lau@onlike.ar">lau@onlike.ar</a>.</p>
+    </div>
+
+    <div class="notas-pie">
+      <span class="notas-pie-k">Notas</span>
+      <ol>
+        <li id="n1">Future Partners y Miles Partnership, <a href="https://www.milespartnership.com/sites/default/files/2026-06/Miles%20x%20Future%20Partners%20Technology%20Trends%20Slide%20Deck.pdf" target="_blank" rel="noopener"><em>Technology Trends: The State of the American Traveler</em></a>, abril de 2026. Encuesta a 4.009 viajeros de Estados Unidos. <a href="#r1" aria-label="Volver al texto">↩</a></li>
+        <li id="n2">Sassato Consulting para la Hawaiʻi Tourism Authority, <a href="https://hta.hawaii.gov/wp-content/uploads/2026/07/handout-14a-full-report-smart-tourism-app.pdf" target="_blank" rel="noopener"><em>Research and Feasibility Report on the Development of a Hawaii Smart Tourism App</em></a>, diciembre de 2024. <a href="#r2" aria-label="Volver al texto">↩</a></li>
+        <li id="n3">Audit Commission de Hong Kong, <a href="https://www.aud.gov.hk/pdf_e/e66ch08.pdf" target="_blank" rel="noopener"><em>Director of Audit's Report No. 66</em></a>, capítulo 8, abril de 2016, párrafos 5.5 a 5.14. Datos de agosto de 2015. <a href="#r3" aria-label="Volver al texto">↩</a></li>
+        <li id="n4">Knowit, empresa que desarrolló la app, <a href="https://www.knowit.eu/cases/new-app-inspires-copenhagens-many-visitors-to-discover-the-city-on-their-own-and-supports-responsible-tourism" target="_blank" rel="noopener">caso «Copenhagen Visitor Service»</a>. <a href="#r4" aria-label="Volver al texto">↩</a></li>
+        <li id="n5">Prague City Tourism, <a href="https://praguecitytourism.com/interest-in-the-prague-visitor-pass-continues-to-grow-more-than-50000-users-in-2025" target="_blank" rel="noopener">comunicado del 17 de diciembre de 2025</a>. <a href="#r5" aria-label="Volver al texto">↩</a></li>
+        <li id="n6">WienTourismus, <a href="https://presse.wien.gv.at/presse/2024/08/22/wientourismus-app-ivie-laedt-zu-neuen-graetzel-spaziergaengen" target="_blank" rel="noopener">comunicado del 22 de agosto de 2024</a>. Primer semestre de 2024. <a href="#r6" aria-label="Volver al texto">↩</a></li>
+        <li id="n7">Google Search Central, <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">«AI features and your website»</a>. <a href="#r7" aria-label="Volver al texto">↩</a></li>
+      </ol>
+    </div>
+
+    <div class="firma">
+      <img src="https://onlike.ar/assets/laura.webp" alt="Laura Silvester, licenciada en Turismo y consultora en estrategia digital">
+      <div>
+        <p>Soy <strong>Laura Silvester</strong>, licenciada en Turismo por la Universidad Nacional de Misiones. Llevo más de veinte años en el sector y hace más de quince que doy clases de marketing turístico. ONLIKE es mi consultoría de estrategia digital, en Eldorado, Misiones.</p>
+        <div class="firma-redes">
+          <a href="https://www.instagram.com/lausilvester" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://linkedin.com/in/lausilvester" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.tiktok.com/@lausilvester" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.facebook.com/onlike.ar" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</article>
+
+<section class="sec-dark cierre">
+  <div class="container">
+    <h2 class="s-title">Contame de qué destino se trata <span class="thin">y qué les preocupa hoy.</span></h2>
+    <div class="cierre-btns">
+      <a href="https://onlike.ar/destinos.html" class="btn-lima">Ver el trabajo con destinos</a>
+      <a href="https://wa.me/543751566488?text=Hola%20Laura%2C%20le%C3%AD%20tu%20nota%20sobre%20apps%20tur%C3%ADsticas%20y%20quiero%20intercambiar." target="_blank" rel="noopener noreferrer" class="btn-ghost js-wa" data-wa="nota-apps-turisticas">Escribirte por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer role="contentinfo">
+  <div style="max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+    <div>
+      <p style="font-size: 0.875rem;color: var(--texto-3);margin-bottom:0.25rem;font-weight:400;">ONLIKE · Laura Silvester · Estrategia y posicionamiento digital</p>
+      <p style="font-size: 0.875rem;color: var(--texto-3);">Eldorado, Misiones, Argentina · <a href="mailto:lau@onlike.ar" style="color: var(--texto-3);">lau@onlike.ar</a> · WhatsApp +54 3751 566488</p>
+    </div>
+    <nav style="display:flex;gap:1.5rem;align-items:center;background:transparent;padding:0;border-bottom:0;backdrop-filter:none;-webkit-backdrop-filter:none;" aria-label="Legal">
+      <a href="https://onlike.ar/" style="font-size: 0.875rem;color: var(--texto-3);">Onlike</a>
+      <a href="https://onlike.ar/notas.html" style="font-size: 0.875rem;color: var(--texto-3);">Notas</a>
+      <a href="https://onlike.ar/privacidad.html" style="font-size: 0.875rem;color: var(--texto-3);">Política de privacidad</a>
+      <span style="font-size: 0.875rem;color: var(--texto-3);">© 2026</span>
+    </nav>
+  </div>
+</footer>
+
+<a href="https://wa.me/543751566488?text=Hola%20Laura%2C%20te%20contacto%20desde%20la%20nota%20sobre%20apps%20tur%C3%ADsticas." target="_blank" rel="noopener noreferrer" class="wa-float js-wa" data-wa="nota-apps-turisticas-flotante" aria-label="Contactar por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span>Escribime por WhatsApp</span>
+</a>
+
+<script>
+  var toggle = document.getElementById('nav-toggle');
+  var navLinks = document.getElementById('nav-links');
+  if (toggle && navLinks) {
+    toggle.addEventListener('click', function() {
+      var e = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!e));
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(function(a) {
+      a.addEventListener('click', function() {
+        navLinks.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+  window.addEventListener('scroll', function() {
+    document.querySelector('header nav').style.boxShadow = window.scrollY > 20 ? '0 2px 20px rgba(0,0,0,0.25)' : 'none';
+  }, {passive: true});
+  document.querySelectorAll('.js-wa').forEach(function(el){
+    el.addEventListener('click', function(){
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({event: 'click_whatsapp', wa_origen: el.getAttribute('data-wa')});
+    });
+  });
+</script>
+</body>
+</html>
