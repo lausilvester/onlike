@@ -57,7 +57,8 @@ test('cada tarjeta tiene dibujo con fondo de la paleta o foto propia con descrip
   for (const t of tarjetas) {
     if (t.foto) {
       assert.ok(t.foto.match(/alt="([^"]{10,})"/), `Foto sin descripción: ${t.titulo}`);
-      const src = t.foto.match(/src="https:\/\/onlike\.ar\/([^"]+)"/)[1];
+      const src = t.foto.match(/src="([^"]+)"/)[1];
+      assert.match(src, /^assets\//, `La foto va con ruta corta, para que se vea en la vista previa: ${src}`);
       assert.ok(existsSync(new URL(src, raiz)), `No existe ${src}`);
     } else assert.ok(['#131625', '#2E2A5C', '#A08AE5', '#C8FF00'].includes(t.fondo), `${t.titulo}: fondo ${t.fondo}`);
   }

@@ -212,6 +212,8 @@ La fecha es la del día en que se publica, la misma que figura en la nota. No se
 - Es propia y se sabe de cuándo es.
 - **Es anterior a la nota.** Una nota de agosto no lleva una foto de noviembre.
 
+La foto se enlaza con la ruta corta (`assets/foto.webp`), sin `https://onlike.ar/` y sin `loading="lazy"`. Con la dirección completa, la vista previa la busca en la web publicada, donde todavía no está, y el navegador guarda ese error por un año.
+
 Como mucho, una foto cada cuatro tarjetas. Lleva descripción para quien no la puede ver: quién está, dónde y qué se ve.
 
 ### Cómo es el dibujo
