@@ -220,10 +220,29 @@ Como mucho, una foto cada cuatro tarjetas. Lleva descripción para quien no la p
 
 - **Un solo objeto que muestra la idea de la nota**, del mundo de los viajes o de la vida diaria. Ejemplos: el celular tapado por el pasto (nadie usa la app), el buzón con telarañas (no llegan consultas), el cartel al que le falta una flecha (la ciudad que la IA no nombra).
 - Se entiende sin leer el título. Si hay que explicarlo, se busca otro objeto.
-- Formas planas, sin sombras ni degradés. Sin texto, salvo el de un cartel que lo tendría en la realidad («hotel»).
-- Sin robots, cerebros, circuitos ni logos de otras empresas.
+- Sin texto, salvo el de un cartel que lo tendría en la realidad («hotel») o una sola letra que es la idea (la «i» de información).
+- Sin robots, cerebros, circuitos, 3D brillante ni logos de otras empresas.
 - No repite el objeto de otra nota.
 - Dibujado en SVG, en un cuadro de 120 × 120, apoyado abajo.
+
+### Estilo «Objeto con idea»
+
+Elegido por Laura el 16 de diciembre de 2026. Lo llevan las tarjetas nuevas y las que se redibujan; las anteriores se pasan de a poco.
+
+- **Un objeto grande:** ocupa entre la mitad y dos tercios del cuadro. Si aparece una persona, es chica y sin rasgos, para dar escala.
+- **Luz de arriba a la izquierda, siempre la misma.** La cara izquierda del objeto va en un tono más claro y la derecha en uno más oscuro. Un filete de brillo en el borde iluminado, en lila claro o blanco roto.
+- **Sombra dura hacia abajo a la derecha:** una copia del contorno, corrida, en un tono más oscuro que el fondo. Sin desenfoque. Sobre una superficie (un mostrador, el piso), la sombra se dibuja sobre esa superficie.
+- **Grano fino sobre el dibujo:** un filtro `feTurbulence` dentro del SVG, con id propio por tarjeta (`grano-` y el objeto). El fondo de la tarjeta queda liso.
+- Formas geométricas simples, con la misma curva en las esquinas. Sin contornos negros ni degradés.
+- Prueba final: achicar la tarjeta a 160 px de ancho. Si la idea no se entiende, se saca un elemento.
+
+Tonos para luces y sombras, de la misma familia: `#B4A2E6` (cara oscura del lila claro), `#7F69CC` y `#7A62C6` (sombra sobre lavanda), `#6E57B8` y `#5E4BA8` (cara oscura del violeta y juntas), `#7A42A6` (cara oscura del violeta), `#1E1B40` (sombra sobre violeta noche), `#9FCB00` (sombra sobre lima).
+
+El filtro de grano, igual en todas:
+
+```html
+<filter id="grano-OBJETO" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="7" result="r"/><feColorMatrix in="r" values="0 0 0 0 .07 0 0 0 0 .08 0 0 0 0 .15 1.6 0 0 0 -.75" result="p"/><feComposite in="p" in2="SourceGraphic" operator="in" result="g"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="g"/></feMerge></filter>
+```
 
 ### Colores
 
@@ -231,7 +250,7 @@ Como mucho, una foto cada cuatro tarjetas. Lleva descripción para quien no la p
 |---|---|
 | Fondo de la tarjeta | navy `#131625`, violeta noche `#2E2A5C` o lavanda `#A08AE5` |
 | Fondo especial | lima `#C8FF00`, en una sola tarjeta cada doce |
-| Dibujo | violeta `#8E51B9`, lavanda `#A08AE5`, lila claro `#D9CCF5`, blanco roto `#ECEEF6`, navy `#131625` |
+| Dibujo | violeta `#8E51B9`, lavanda `#A08AE5`, lila claro `#D9CCF5`, blanco roto `#ECEEF6`, navy `#131625`, y los tonos de luz y sombra del estilo «Objeto con idea» |
 | Acento | lima `#C8FF00`, en un solo detalle |
 | Algo que baja o falta | magenta `#FF3EBE` |
 
