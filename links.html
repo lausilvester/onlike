@@ -23,7 +23,7 @@
 <meta name="theme-color" content="#131625">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,700&family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -230,6 +230,19 @@
 
   .signature span { color: var(--lima); }
 
+  /* Tarjeta del regalo: usa los colores, los dibujos y la letra de Mocktail Lab */
+  .regalo { position: relative; display: flex; align-items: center; gap: 0.75rem; margin: 0.75rem 0; padding: 1.5rem 1rem 1.5rem 1.25rem; border-radius: 12px; background: #FFAD67; color: #201C1B; text-decoration: none; line-height: 1.35; transition: transform 0.18s ease; }
+  .regalo:hover { transform: translateY(-1px); }
+  .regalo-texto { flex: 1; min-width: 0; }
+  .regalo-texto span { display: block; }
+  .regalo-sobre { font-weight: 700; }
+  .regalo-nombre { font-family: 'Fraunces', serif; font-style: italic; font-weight: 700; font-size: 2rem; line-height: 1.1; margin: 0.4rem 0 0.5rem; }
+  .regalo-nota { margin-top: 0.6rem; font-weight: 700; }
+  .regalo-copa { width: 36%; max-width: 140px; aspect-ratio: 4 / 5; flex: none; background: #FF7547; border-radius: 10px; }
+  .regalo-rodaja { position: absolute; top: -18px; right: -12px; width: 62px; height: 62px; animation: mecer 5s ease-in-out infinite; }
+  .regalo-menta { position: absolute; top: -34px; right: 26px; width: 84px; height: 84px; transform: rotate(-30deg); }
+  @keyframes mecer { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
+
   /* foco visible y movimiento reducido */
   :focus-visible { outline: 2px solid #C8FF00; outline-offset: 3px; }
   @media (prefers-reduced-motion: reduce) {
@@ -379,11 +392,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <nav class="links" aria-label="Accesos directos">
 
-    <p class="label">Regalo de Año Nuevo</p>
-
-    <a href="https://mocktail-lab.lausilvester.chatgpt.site/" class="link-btn link-btn--primary js-link" data-link="mocktail-lab">
-      Mocktail Lab
-      <span>Explorá bebidas sin alcohol agregado, armá tu lista de compras y guardá tus pruebas en un cuaderno propio.</span>
+    <a href="https://mocktail-lab.lausilvester.chatgpt.site/" class="regalo js-link" data-link="mocktail-lab">
+      <svg class="regalo-rodaja" aria-hidden="true" focusable="false" viewBox="-100 -100 200 200"><g transform="translate(0 0) rotate(0) scale(1.9)"><circle r="50" fill="#851744"></circle><circle r="45" fill="#ffd2dd"></circle><path transform="rotate(0)" fill="#851744" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(40)" fill="#851744" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(80)" fill="#851744" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(120)" fill="#851744" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(160)" fill="#851744" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(200)" fill="#851744" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(240)" fill="#851744" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(280)" fill="#851744" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(320)" fill="#851744" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path></g></svg>
+      <svg class="regalo-menta" aria-hidden="true" focusable="false" viewBox="-100 -100 200 200"><g><g transform="rotate(-57) scale(0.78)"><path fill="#851744" d="M0 4 Q-43 -23 1 -76 Q41 -25 0 4"></path><path stroke="#ffd2dd" fill="none" stroke-width="2.5" d="M0 4L0 -59M0 -17l-14 -15m14 4 12 -16M0 -36l-10 -11"></path></g><g transform="rotate(-8) scale(1)"><path fill="#851744" d="M0 4 Q-43 -23 1 -76 Q41 -25 0 4"></path><path stroke="#ffd2dd" fill="none" stroke-width="2.5" d="M0 4L0 -59M0 -17l-14 -15m14 4 12 -16M0 -36l-10 -11"></path></g><g transform="rotate(42) scale(0.78)"><path fill="#851744" d="M0 4 Q-43 -23 1 -76 Q41 -25 0 4"></path><path stroke="#ffd2dd" fill="none" stroke-width="2.5" d="M0 4L0 -59M0 -17l-14 -15m14 4 12 -16M0 -36l-10 -11"></path></g></g></svg>
+      <span class="regalo-texto">
+        <span class="regalo-sobre">Mi regalito de fin de año</span>
+        <span class="regalo-nombre">Mocktail Lab</span>
+        <span>119 ideas sin alcohol agregado</span>
+        <span class="regalo-nota">Gratis y sin registro</span>
+      </span>
+      <svg viewBox="65 24 210 260" class="regalo-copa" aria-hidden="true" focusable="false"><g transform="translate(170 144) rotate(-7)"><g transform="translate(15 -60)"><g><g transform="rotate(-57) scale(0.78)"><path fill="#ffd2dd" d="M0 4 Q-43 -23 1 -76 Q41 -25 0 4"></path><path stroke="#ff7547" fill="none" stroke-width="2.5" d="M0 4L0 -59M0 -17l-14 -15m14 4 12 -16M0 -36l-10 -11"></path></g><g transform="rotate(-8) scale(1)"><path fill="#ffd2dd" d="M0 4 Q-43 -23 1 -76 Q41 -25 0 4"></path><path stroke="#ff7547" fill="none" stroke-width="2.5" d="M0 4L0 -59M0 -17l-14 -15m14 4 12 -16M0 -36l-10 -11"></path></g><g transform="rotate(42) scale(0.78)"><path fill="#ffd2dd" d="M0 4 Q-43 -23 1 -76 Q41 -25 0 4"></path><path stroke="#ff7547" fill="none" stroke-width="2.5" d="M0 4L0 -59M0 -17l-14 -15m14 4 12 -16M0 -36l-10 -11"></path></g></g></g><path fill="#851744" d="M-74 -77H74C91 -22 91 36 6 47V99L48 108V115H-48V108L-6 99V47C-91 36 -91 -22 -74 -77Z"></path><g transform="translate(-32 -47) rotate(0) scale(0.96)"><circle r="50" fill="#ffd2dd"></circle><circle r="45" fill="#ff7547"></circle><path transform="rotate(0)" fill="#ffd2dd" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(40)" fill="#ffd2dd" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(80)" fill="#ffd2dd" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(120)" fill="#ffd2dd" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(160)" fill="#ffd2dd" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(200)" fill="#ffd2dd" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(240)" fill="#ffd2dd" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(280)" fill="#ffd2dd" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path><path transform="rotate(320)" fill="#ffd2dd" d="M-2 -7 Q0 -4 2 -7L12 -35 Q14 -41 0 -41 T-12 -35Z"></path></g></g></svg>
     </a>
 
     <p class="label">Notas</p>
